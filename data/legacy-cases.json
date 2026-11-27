@@ -1,0 +1,1190 @@
+{
+  "intent_extraction": {
+    "upstream_url": "https://github.com/Tencent/WeVisCut",
+    "methods": [
+      "Open source WeVisCut segment_article",
+      "Open source WeVisCut plan_shots"
+    ],
+    "model_runtime": "Local Qwen with an adapter for stage 1 observations",
+    "cases": [
+      {
+        "title": "火箭如何送人上天",
+        "url": "https://tencent.github.io/WeVisCut/assets/videos/space.mp4",
+        "human_edited": false,
+        "official_gallery": true,
+        "upstream": "94dc8a7fe43a5e0da21e97d5aaf470a39329db3a",
+        "stage1": "local Whisper + FFmpeg cuts + Qwen3-VL captions",
+        "source_sha256": "6d2d14577d6cceed609cf44190e10a66e7884668044005277a2168b76bc84161",
+        "case": "WV01",
+        "observations": {
+          "asr": {
+            "overall_intent": "解析火箭升空背后的物理原理与多级设计智慧",
+            "music_style": "中快速科幻纪录片纯音乐，电子合成器与低沉贝斯，神秘宏大且充满探索感",
+            "chapters": [
+              {
+                "segment_id": "seg_01",
+                "structure_label": "引子",
+                "title": "仰望苍穹的钢铁巨兽",
+                "summary": "描绘火箭发射时的震撼视觉与人类探索梦想，引出对升空力量的好奇。"
+              },
+              {
+                "segment_id": "seg_02",
+                "structure_label": "核心章节",
+                "title": "反推之力挣脱引力牢笼",
+                "summary": "阐述牛顿第三定律在火箭推进中的应用，以及克服地球引力所需的逃逸速度。"
+              },
+              {
+                "segment_id": "seg_03",
+                "structure_label": "核心章节",
+                "title": "多级接力加速飞向宇宙",
+                "summary": "介绍宇宙速度的分级概念及多极火箭通过脱落减轻重量以实现持续加速的设计逻辑。"
+              }
+            ],
+            "shots": [
+              {
+                "shot_id": "1",
+                "segment_id": "seg_01",
+                "start_sec": 0.0,
+                "end_sec": 8.62,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "通过强烈的视觉冲击展示火箭发射瞬间的宏大场面，引出探索主题。",
+                "design_rationale": "利用火焰撕裂夜空的动态对比和仰拍构图，强化“钢铁巨兽”的力量感。",
+                "visual_direction": "镜头从火焰特写快速拉远至全景，配合仰拍视角展现火箭直冲云霄的巍峨感与震撼力。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "2",
+                "segment_id": "seg_01",
+                "start_sec": 9.4,
+                "end_sec": 17.86,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "将物理发射过程升华为人类探索梦想的象征，建立地面与星空的连接意象。",
+                "design_rationale": "利用长焦压缩空间或广角透视，突出光柱的笔直与深远，营造梦幻氛围。",
+                "visual_direction": "固定仰拍镜头，保持画面稳定，强调光柱的垂直线条感与延伸感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "3",
+                "segment_id": "seg_01",
+                "start_sec": 18.48,
+                "end_sec": 25.82,
+                "source_shot_ids": [
+                  "P02"
+                ],
+                "intent": "通过静态的宏大物体与人类渺小的对比，自然引出对升空力量的好奇提问。",
+                "design_rationale": "利用前景人物或观察视角作为切入点，引导观众视线投向火箭，铺垫悬念。",
+                "visual_direction": "中景镜头缓慢推近，聚焦于火箭主体与仰望者的视线交汇，节奏舒缓。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "4",
+                "segment_id": "seg_01",
+                "start_sec": 26.52,
+                "end_sec": 34.54,
+                "source_shot_ids": [
+                  "P02",
+                  "P03"
+                ],
+                "intent": "揭示火箭升空的微观物理机制，解释推力产生的源头。",
+                "design_rationale": "通过内部视角的极端环境描写，直观呈现“剧烈反应”与“高速喷射”的过程。",
+                "visual_direction": "微距特写镜头配合高速摄影，展现气体湍流与能量爆发的细节，节奏紧凑。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "5",
+                "segment_id": "seg_02",
+                "start_sec": 35.08,
+                "end_sec": 43.74,
+                "source_shot_ids": [
+                  "P03",
+                  "P04"
+                ],
+                "intent": "将抽象的牛顿第三定律具象化为火箭前行的视觉事实，解释升空原理。",
+                "design_rationale": "通过前后力量的视觉化呈现（向前飞行 vs 向后喷射），直观演绎作用力与反作用力的关系。",
+                "visual_direction": "跟随镜头或侧拍视角，强调火箭向前的动势与尾部推力的平衡关系。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "6",
+                "segment_id": "seg_02",
+                "start_sec": 44.6,
+                "end_sec": 51.02,
+                "source_shot_ids": [
+                  "P04",
+                  "P05"
+                ],
+                "intent": "具象化“地球引力”这一抽象概念，通过视觉上的“无法起飞”状态解释引力的束缚作用。",
+                "design_rationale": "将不可见的引力转化为可见的“按住”动作，利用静止或微颤的画面表现“死死拽住”的力度，为后文火箭挣脱做铺垫。",
+                "visual_direction": "采用低角度仰拍或上帝视角俯冲，配合缓慢下压的镜头运动，营造引力压迫的窒息节奏；色调偏冷暗，强调束缚感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "7",
+                "segment_id": "seg_02",
+                "start_sec": 51.44,
+                "end_sec": 59.14,
+                "source_shot_ids": [
+                  "P05",
+                  "P06"
+                ],
+                "intent": "展示达到逃逸速度后的物理结果，即彻底摆脱引力进入宇宙的过程。",
+                "design_rationale": "通过火箭突破“牢笼”的视觉瞬间，直观呈现 7.9 公里/秒这一关键数值带来的质变效果。",
+                "visual_direction": "镜头跟随火箭快速拉升并拉远，展现从地面束缚到太空自由的动态对比；节奏由缓转急，强调速度感与解脱感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "8",
+                "segment_id": "seg_03",
+                "start_sec": 59.9,
+                "end_sec": 67.86,
+                "source_shot_ids": [
+                  "P06",
+                  "P07"
+                ],
+                "intent": "直观对比第一、二、三宇宙速度对应的不同飞行目标（环绕、出地、出太阳系）。",
+                "design_rationale": "将抽象的速度数值转化为具体的空间距离和轨迹终点，帮助观众建立速度与范围的对应认知。",
+                "visual_direction": "采用分镜式构图或平滑转场，依次展示三种不同的飞行路径与终点；节奏平稳清晰，便于观众理解层级关系。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "9",
+                "segment_id": "seg_03",
+                "start_sec": 68.72,
+                "end_sec": 71.62,
+                "source_shot_ids": [
+                  "P07"
+                ],
+                "intent": "用熟悉的“接力赛”场景类比多级火箭的设计逻辑，降低理解门槛。",
+                "design_rationale": "选取人类最易理解的“接力”行为作为视觉隐喻，直接对应后文的燃料脱落与加速机制。",
+                "visual_direction": "侧面跟拍或低角度仰拍，强调奔跑的速度感与团队协作的节奏；画面明亮流畅，充满动感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "10",
+                "segment_id": "seg_03",
+                "start_sec": 72.26,
+                "end_sec": 77.2,
+                "source_shot_ids": [
+                  "P08"
+                ],
+                "intent": "具体演示“燃料耗尽自动脱落”这一动作及其带来的“减轻重量、继续加速”的物理后果。",
+                "design_rationale": "通过视觉上的“减重”（脱落）直接关联到速度提升，强化多级火箭设计的核心逻辑。",
+                "visual_direction": "特写镜头捕捉分离瞬间的机械震动与碎片飞溅，随即镜头拉远展示剩余箭体加速上升的轨迹；节奏紧凑有力。",
+                "is_spotlight": true
+              }
+            ]
+          },
+          "visual": {
+            "overall_intent": "解析火箭发射原理与多级设计",
+            "music_style": "中快速科幻纪录片纯音乐，电子合成器、低频脉冲与弦乐，神秘宏大且充满探索感",
+            "chapters": [
+              {
+                "segment_id": "seg_01",
+                "structure_label": "引子",
+                "title": "钢铁巨兽撕裂夜空",
+                "summary": "描述火箭点火升空的震撼视觉场景及人类探索梦想。"
+              },
+              {
+                "segment_id": "seg_02",
+                "structure_label": "核心章节",
+                "title": "阐述牛顿第三定律",
+                "summary": "阐述牛顿第三定律、地球引力束缚及第一宇宙速度的物理原理。"
+              },
+              {
+                "segment_id": "seg_03",
+                "structure_label": "核心章节",
+                "title": "多级接力加速入宇",
+                "summary": "介绍宇宙速度分级概念及多极火箭脱落的减重加速机制。"
+              }
+            ],
+            "shots": [
+              {
+                "shot_id": "1",
+                "segment_id": "seg_01",
+                "start_sec": 0.0,
+                "end_sec": 8.62,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "展示火箭点火瞬间的震撼场面及推力效果。",
+                "design_rationale": "利用明暗对比突出火焰与夜空的张力，通过仰拍视角强化箭体的沉重感与升空气势。",
+                "visual_direction": "镜头从底部仰拍，伴随火箭上升缓慢上摇，色调由暗转亮，强调视觉冲击力。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "2",
+                "segment_id": "seg_01",
+                "start_sec": 9.4,
+                "end_sec": 17.86,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "表现火箭升空轨迹及其承载的人类探索梦想。",
+                "design_rationale": "通过垂直构图强化“连接地面与星辰”的空间感，光柱作为视觉引导线延伸视线至天际。",
+                "visual_direction": "固定机位或极缓慢的垂直上摇，构图保持对称，营造神圣与宏大的氛围。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "3",
+                "segment_id": "seg_01",
+                "start_sec": 18.48,
+                "end_sec": 25.82,
+                "source_shot_ids": [
+                  "P02"
+                ],
+                "intent": "引出关于火箭如何挣脱地球引力的核心疑问。",
+                "design_rationale": "通过特写展现燃料燃烧的剧烈状态，暗示巨大的能量来源，为后文解释原理做铺垫。",
+                "visual_direction": "中近景跟随拍摄，配合轻微的震动效果模拟发射时的剧烈运动感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "4",
+                "segment_id": "seg_01",
+                "start_sec": 26.52,
+                "end_sec": 34.54,
+                "source_shot_ids": [
+                  "P02",
+                  "P03"
+                ],
+                "intent": "具象化展示发动机内部产生推力的物理过程。",
+                "design_rationale": "将抽象的“高温高压”转化为可视化的剧烈反应画面，通过向后喷射的动态暗示反作用力的存在。",
+                "visual_direction": "微距特写，画面充满动态模糊与光效，强调气体的高速运动状态。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "5",
+                "segment_id": "seg_02",
+                "start_sec": 35.08,
+                "end_sec": 43.74,
+                "source_shot_ids": [
+                  "P03",
+                  "P04"
+                ],
+                "intent": "阐释牛顿第三定律在火箭推进中的具体应用及反作用力机制。",
+                "design_rationale": "通过宏观画面展示“向前飞行”与“向后喷射”的对应关系，直观呈现作用力与反作用力的平衡。",
+                "visual_direction": "远景跟随拍摄，构图体现前后方向的张力，节奏平稳以阐述科学原理。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "6",
+                "segment_id": "seg_02",
+                "start_sec": 44.6,
+                "end_sec": 51.02,
+                "source_shot_ids": [
+                  "P04",
+                  "P05"
+                ],
+                "intent": "具象化抽象的地球引力概念，解释为何火箭无法轻易升空。",
+                "design_rationale": "将不可见的引力转化为可见的束缚线条，通过静态画面的紧张感为后续的反作用力爆发做铺垫。",
+                "visual_direction": "采用低角度仰拍或特写强调压迫感，节奏缓慢沉重，构图上利用垂直线条强化“拽住”的张力。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "7",
+                "segment_id": "seg_02",
+                "start_sec": 51.44,
+                "end_sec": 59.14,
+                "source_shot_ids": [
+                  "P05",
+                  "P06"
+                ],
+                "intent": "展示反作用力如何克服引力，呈现从地面到太空的动态变化过程。",
+                "design_rationale": "通过明暗对比和快速运动模糊表现“挣脱”瞬间的爆发力，直观体现逃逸速度的概念。",
+                "visual_direction": "镜头快速上摇跟随火箭升空轨迹，色调由暗转亮，营造视觉冲击力与速度感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "8",
+                "segment_id": "seg_03",
+                "start_sec": 59.9,
+                "end_sec": 67.86,
+                "source_shot_ids": [
+                  "P06",
+                  "P07"
+                ],
+                "intent": "阐述第二、第三宇宙速度的定义及其对应的飞行目标（环绕地球与飞出太阳系）。",
+                "design_rationale": "在真实火箭升空背景下叠加抽象的轨迹示意，清晰界定不同速度门槛的物理意义。",
+                "visual_direction": "镜头拉远展现宏大空间感，节奏平稳舒缓，利用光效线条引导视线区分不同速度层级。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "9",
+                "segment_id": "seg_03",
+                "start_sec": 68.72,
+                "end_sec": 71.62,
+                "source_shot_ids": [
+                  "P07"
+                ],
+                "intent": "将多级火箭的设计原理类比为“接力赛”，建立直观理解。",
+                "design_rationale": "利用火箭连贯的飞行姿态隐喻接力的连续性，为后续展示分离动作做铺垫。",
+                "visual_direction": "镜头保持中景稳定跟随，节奏轻快流畅，构图强调火箭的整体形态与太空环境的对比。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "10",
+                "segment_id": "seg_03",
+                "start_sec": 72.26,
+                "end_sec": 77.2,
+                "source_shot_ids": [
+                  "P08"
+                ],
+                "intent": "展示燃料耗尽后自动脱落减重机制，解释为何能继续加速。",
+                "design_rationale": "通过分离动作的视觉中断和后续速度的明显变化，直观呈现质量减少导致加速度增加的物理逻辑。",
+                "visual_direction": "镜头捕捉分离瞬间的顿挫感，随后迅速推近或加速跟随剩余箭体，强调“变轻”后的速度提升。",
+                "is_spotlight": true
+              }
+            ]
+          }
+        }
+      },
+      {
+        "title": "大树如何把水送上树冠",
+        "url": "https://tencent.github.io/WeVisCut/assets/videos/tree.mp4",
+        "human_edited": false,
+        "official_gallery": true,
+        "upstream": "94dc8a7fe43a5e0da21e97d5aaf470a39329db3a",
+        "stage1": "local Whisper + FFmpeg cuts + Qwen3-VL captions",
+        "source_sha256": "f4fe8b54c6bc3ce24ae78764deedfca38cbd4870aff4e55c3e2c13b829bef749",
+        "case": "WV02",
+        "observations": {
+          "asr": {
+            "overall_intent": "揭秘植物无需水泵即可将水分输送至树冠顶端的物理机制",
+            "music_style": "中速科普纪录片纯音乐，钢琴与弦乐铺垫，节奏平稳清晰，充满探索感",
+            "chapters": [
+              {
+                "segment_id": "seg_01",
+                "structure_label": "引子",
+                "title": "树木如何把水送到顶端",
+                "summary": "提出大树输送水分看似违背常理的疑问，引出植物体内精密液压系统的存在。"
+              },
+              {
+                "segment_id": "seg_02",
+                "structure_label": "概述",
+                "title": "水分吸收与木质部导通",
+                "summary": "阐述水分从土壤经根毛渗透进入细胞，最终在木质部形成连续水柱的过程。"
+              },
+              {
+                "segment_id": "seg_03",
+                "structure_label": "核心章节",
+                "title": "蒸腾拉力与内聚力机制",
+                "summary": "解析叶片气孔蒸腾产生的负压拉力，以及导管壁特性如何维持水柱不断裂。"
+              },
+              {
+                "segment_id": "seg_04",
+                "structure_label": "总结升华",
+                "title": "顶端消耗与体温平衡",
+                "summary": "说明水分到达树冠后的去向，即光合作用消耗及多余水分散湿以维持体温。"
+              }
+            ],
+            "shots": [
+              {
+                "shot_id": "1",
+                "segment_id": "seg_01",
+                "start_sec": 0.0,
+                "end_sec": 6.02,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "通过视觉上的巨大反差（树的高 vs 无泵）引出核心科学问题：水如何上升？",
+                "design_rationale": "利用仰拍视角直观呈现“高耸入云”的视觉特征，为后续微观解释建立宏观悬念。",
+                "visual_direction": "采用大广角仰视构图，营造压迫感与神秘感；节奏由缓入急，配合疑问音效铺垫悬念。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "2",
+                "segment_id": "seg_01",
+                "start_sec": 6.7,
+                "end_sec": 17.34,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "揭示植物体内存在类似液压系统的物理结构，将抽象的“液压系统”具象化为可视化的导管网络。",
+                "design_rationale": "通过微观视角放大内部结构，用“吸管”的视觉隐喻帮助观众理解导管的功能与形态。",
+                "visual_direction": "微距摄影风格，光线穿透导管呈现通透感；节奏平稳流畅，展现结构的精密与秩序。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "3",
+                "segment_id": "seg_01",
+                "start_sec": 18.0,
+                "end_sec": 24.32,
+                "source_shot_ids": [
+                  "P02"
+                ],
+                "intent": "展示水分吸收的起始步骤：从土壤环境进入根毛细胞的具体过程。",
+                "design_rationale": "将抽象的“渗透作用”转化为可见的水流方向变化，明确起点（土壤）与终点（根部）。",
+                "visual_direction": "微距特写，强调水分子与细胞膜的接触界面；节奏舒缓，突出“进入”的动作感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "4",
+                "segment_id": "seg_01",
+                "start_sec": 24.76,
+                "end_sec": 30.72,
+                "source_shot_ids": [
+                  "P02",
+                  "P03"
+                ],
+                "intent": "解释渗透压原理：通过浓度差异展示水分子为何会自发进入细胞。",
+                "design_rationale": "用视觉上的颜色深浅对比具象化“浓度高低”，避免枯燥的文字说明，直接呈现物理结果。",
+                "visual_direction": "对比构图，利用色彩浓淡差异直观表现浓度差；节奏清晰明确，强调“自然移动”的必然性。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "5",
+                "segment_id": "seg_02",
+                "start_sec": 31.44,
+                "end_sec": 37.02,
+                "source_shot_ids": [
+                  "P03",
+                  "P04"
+                ],
+                "intent": "承接上一步的吸收过程，展示水分进入木质部后形成的连续介质状态，为向上运输做铺垫。",
+                "design_rationale": "将分散的细胞吸水整合为宏观的“连续水柱”视觉形象，建立从微观到宏观的逻辑过渡。",
+                "visual_direction": "纵向构图，强调水柱的连贯性与垂直方向；节奏由静转动，暗示即将开始的上升运动。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "6",
+                "segment_id": "seg_02",
+                "start_sec": 37.54,
+                "end_sec": 41.7,
+                "source_shot_ids": [
+                  "P05"
+                ],
+                "intent": "直观呈现蒸腾拉力的作用对象与方向，建立水分向上运动的视觉基础。",
+                "design_rationale": "将抽象的“蒸腾拉力”具象化为可见的水柱上升流，通过微观视角打破常规认知，为后续解释机制做铺垫。",
+                "visual_direction": "采用微距特写镜头，配合缓慢的纵向推拉运镜，强调水柱的连贯性与上升动态，节奏平稳。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "7",
+                "segment_id": "seg_02",
+                "start_sec": 42.32,
+                "end_sec": 47.68,
+                "source_shot_ids": [
+                  "P05",
+                  "P06"
+                ],
+                "intent": "揭示叶片气孔蒸腾与下方水柱上升之间的直接因果关系。",
+                "design_rationale": "通过展示气孔开合与水柱牵引的同步性，让观众理解负压产生的物理机制。",
+                "visual_direction": "采用分屏或前后景深结合，前景展示气孔吐纳，背景虚化处表现水柱被拉长的动态，节奏轻快且具因果关联。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "8",
+                "segment_id": "seg_03",
+                "start_sec": 48.4,
+                "end_sec": 52.54,
+                "source_shot_ids": [
+                  "P06",
+                  "P07"
+                ],
+                "intent": "通过巨大的空间跨度（几十米）与微小的水柱形成视觉反差，突显克服重力的难度。",
+                "design_rationale": "利用长焦压缩或广角延伸来表现高度，将“几十米”这一抽象概念转化为可感知的垂直距离。",
+                "visual_direction": "采用大远景或高角度俯拍，强调垂直高度与重力方向的对抗，画面需体现空间的纵深感与静谧感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "9",
+                "segment_id": "seg_03",
+                "start_sec": 53.14,
+                "end_sec": 57.64,
+                "source_shot_ids": [
+                  "P07",
+                  "P08"
+                ],
+                "intent": "解释水柱为何能保持连续不断裂的物理结构基础。",
+                "design_rationale": "聚焦于导管壁的材质特性，通过视觉上的“完整”来对应叙事中的“防止断裂”。",
+                "visual_direction": "采用微距特写配合缓慢旋转运镜，突出导管壁的通透性与完整性，光线需柔和以体现“清水性”。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "10",
+                "segment_id": "seg_03",
+                "start_sec": 58.2,
+                "end_sec": 63.16,
+                "source_shot_ids": [
+                  "P08",
+                  "P09"
+                ],
+                "intent": "通过“弹性绳索”的视觉隐喻，具象化解释水分子间强大的内聚力。",
+                "design_rationale": "将不可见的分子间作用力转化为可见的宏观物理形态（弹性绳索），降低理解门槛。",
+                "visual_direction": "采用抽象化或微观拟物化的视觉风格，将水柱表现为弹性绳索，配合轻微的形变动画表现内聚力。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "11",
+                "segment_id": "seg_04",
+                "start_sec": 63.82,
+                "end_sec": 68.76,
+                "source_shot_ids": [
+                  "P09"
+                ],
+                "intent": "具象化解释水分到达树冠后的首要去向，即通过光合作用被消耗。",
+                "design_rationale": "将抽象的“光合作用耗水”转化为可视化的细胞微观场景，建立前文输送与末端消耗的闭环逻辑。",
+                "visual_direction": "采用微距摄影质感，光线明亮温暖，强调微观世界的精密感；节奏平稳，配合解说词逐步揭示能量转化机制。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "12",
+                "segment_id": "seg_04",
+                "start_sec": 69.52,
+                "end_sec": 75.16,
+                "source_shot_ids": [
+                  "P09",
+                  "P10"
+                ],
+                "intent": "展示多余水分散湿的过程，并点明其对维持植株体温平衡的关键作用。",
+                "design_rationale": "通过可见的蒸汽升腾直观呈现“蒸腾散热”这一物理现象，呼应前文的光合作用消耗，完成对水分去向的双重解释。",
+                "visual_direction": "镜头缓慢拉远，展现宏观环境下的热对流效果；色调偏暖，利用蒸汽的动态模糊营造散热氛围。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "13",
+                "segment_id": "seg_04",
+                "start_sec": 75.88,
+                "end_sec": 77.68,
+                "source_shot_ids": [
+                  "P10"
+                ],
+                "intent": "通过假设缺失蒸腾作用后的极端负面结果，反向论证该机制对植物生存的必要性。",
+                "design_rationale": "利用“有水分”与“无水分”的视觉反差（前文生机盎然 vs 此处枯萎焦黄），强化观众对蒸腾作用重要性的认知。",
+                "visual_direction": "色调转为焦黄与灰暗，光影对比强烈，营造压抑与危机感；节奏突然放缓，强调后果的严重性。",
+                "is_spotlight": true
+              }
+            ]
+          },
+          "visual": {
+            "overall_intent": "揭秘植物依靠物理定律将水分输送至树冠的精密液压机制",
+            "music_style": "中速科普纪录片纯音乐，钢琴与弦乐铺垫，节奏平稳清晰，充满探索感与理性秩序",
+            "chapters": [
+              {
+                "segment_id": "seg_01",
+                "structure_label": "引子",
+                "title": "大树输水的核心疑问",
+                "summary": "提出大树输水的核心疑问，引出植物体内精密液压系统的存在。"
+              },
+              {
+                "segment_id": "seg_02",
+                "structure_label": "概述",
+                "title": "形成连续水柱的过程",
+                "summary": "阐述水分从土壤经根毛细胞渗透作用进入木质部，形成连续水柱的过程。"
+              },
+              {
+                "segment_id": "seg_03",
+                "structure_label": "核心章节",
+                "title": "蒸腾拉力与内聚力驱动",
+                "summary": "解析叶片气孔开闭产生的负压拉力，以及水分子内聚力如何克服重力传导至树梢。"
+              },
+              {
+                "segment_id": "seg_04",
+                "structure_label": "总结升华",
+                "title": "水分消耗与体温平衡",
+                "summary": "说明到达树冠的水分被光合作用消耗，多余水分散湿以维持植株体温平衡。"
+              }
+            ],
+            "shots": [
+              {
+                "shot_id": "1",
+                "segment_id": "seg_01",
+                "start_sec": 0.0,
+                "end_sec": 6.02,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "通过视觉上的‘看不清’引发观众对大树如何输水的天然好奇，引出核心问题。",
+                "design_rationale": "利用景深变化模拟人类观察远处物体时的视觉体验，将抽象的‘疑惑’具象化为画面的清晰度变化。",
+                "visual_direction": "采用由模糊到清晰的焦点转换（Rack Focus）或推镜头，营造神秘感与探索欲，节奏舒缓。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "2",
+                "segment_id": "seg_01",
+                "start_sec": 6.7,
+                "end_sec": 17.34,
+                "source_shot_ids": [
+                  "P01"
+                ],
+                "intent": "揭示大树输水的秘密机制，将抽象的‘液压系统’转化为可视化的导管网络。",
+                "design_rationale": "通过透视或 X 光视角展示树干内部结构，直观呈现‘根系 - 导管 - 叶片’的连接逻辑。",
+                "visual_direction": "固定机位或缓慢拉远，配合半透明的透视效果展示内部结构，节奏平稳，强调系统的精密感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "3",
+                "segment_id": "seg_01",
+                "start_sec": 18.0,
+                "end_sec": 24.32,
+                "source_shot_ids": [
+                  "P02"
+                ],
+                "intent": "展示水分吸收的起始步骤，将宏观的‘吸水’拆解为微观的‘渗透作用’。",
+                "design_rationale": "通过微距视角放大根毛结构，让观众直观看到水分子进入细胞的瞬间动作。",
+                "visual_direction": "微距摄影风格，焦点集中在根毛与土壤交界处，节奏紧凑，突出微观世界的动态。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "4",
+                "segment_id": "seg_01",
+                "start_sec": 24.76,
+                "end_sec": 30.72,
+                "source_shot_ids": [
+                  "P02",
+                  "P03"
+                ],
+                "intent": "解释渗透压原理，说明水为何能自动进入细胞，建立浓度差与吸水动作的因果关系。",
+                "design_rationale": "通过对比细胞内外环境及水分子的运动轨迹，直观呈现‘高浓度吸引低浓度’的物理规律。",
+                "visual_direction": "特写镜头配合动态线条或粒子特效示意水流方向，节奏由缓转急，强调‘自然移动’的力学过程。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "5",
+                "segment_id": "seg_02",
+                "start_sec": 31.44,
+                "end_sec": 37.02,
+                "source_shot_ids": [
+                  "P03",
+                  "P04"
+                ],
+                "intent": "总结前序步骤，展示水分从根部到木质部的连续传输状态，为后续解释拉力做铺垫。",
+                "design_rationale": "利用垂直构图和连续的水流形态，视觉化呈现‘连续水柱’这一关键概念。",
+                "visual_direction": "低角度仰拍配合垂直向上的运镜或动态线条延展，节奏流畅连贯，强调水柱的连续性。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "6",
+                "segment_id": "seg_02",
+                "start_sec": 37.54,
+                "end_sec": 41.7,
+                "source_shot_ids": [
+                  "P05"
+                ],
+                "intent": "直观展示蒸腾拉力驱动水分向上运动的关键机制。",
+                "design_rationale": "通过微观动态画面将抽象的“拉力”概念具象化，为后续解释气孔作用做铺垫。",
+                "visual_direction": "镜头采用微距特写，配合缓慢的上推运镜，强调水珠上升的动态轨迹与质感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "7",
+                "segment_id": "seg_02",
+                "start_sec": 42.32,
+                "end_sec": 47.68,
+                "source_shot_ids": [
+                  "P05",
+                  "P06"
+                ],
+                "intent": "揭示叶片气孔开闭与下方水柱上升之间的物理因果关系。",
+                "design_rationale": "将不可见的“负压”转化为可见的牵引动作，强化蒸腾作用的动力源地位。",
+                "visual_direction": "镜头聚焦气孔开闭的微观动态，利用线条动效模拟负压产生的牵引力，节奏轻快。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "8",
+                "segment_id": "seg_03",
+                "start_sec": 48.4,
+                "end_sec": 52.54,
+                "source_shot_ids": [
+                  "P06",
+                  "P07"
+                ],
+                "intent": "具象化展示拉力传导距离之远及其克服重力的能力。",
+                "design_rationale": "通过空间尺度的剧烈变化（从微观到几十米高），直观呈现拉力的强大与重力对抗的张力。",
+                "visual_direction": "采用大远景仰拍配合极速拉升运镜，展现水柱跨越重力的宏大尺度与垂直感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "9",
+                "segment_id": "seg_03",
+                "start_sec": 53.14,
+                "end_sec": 57.64,
+                "source_shot_ids": [
+                  "P07",
+                  "P08"
+                ],
+                "intent": "解释木质部导管壁的物理特性如何防止水柱断裂。",
+                "design_rationale": "将“纤维素构成”和“清水性”转化为可见的材质质感与连续的水流形态，支撑前文拉力传导的可行性。",
+                "visual_direction": "镜头聚焦导管壁的微观结构纹理，配合水柱紧绷的视觉表现，强调其完整性与韧性。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "10",
+                "segment_id": "seg_03",
+                "start_sec": 58.2,
+                "end_sec": 63.16,
+                "source_shot_ids": [
+                  "P08",
+                  "P09"
+                ],
+                "intent": "用“弹性绳索”的比喻形象化解释水分子间强大的内聚力。",
+                "design_rationale": "将抽象的分子间作用力转化为具象的物体形态（弹性绳索），帮助观众理解内聚力的本质。",
+                "visual_direction": "镜头保持相对稳定，通过动态线条或粒子特效模拟水分子间的内聚力，营造张力感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "11",
+                "segment_id": "seg_04",
+                "start_sec": 63.82,
+                "end_sec": 68.76,
+                "source_shot_ids": [
+                  "P09"
+                ],
+                "intent": "具象化 ASR 中‘水分到达树冠顶端’及‘光合作用消耗’的机制。",
+                "design_rationale": "将抽象的‘消耗’转化为可见的叶片生机，呼应章节标题中的‘水分消耗’。",
+                "visual_direction": "微距特写，配合柔和的自然光效，节奏舒缓以体现生理过程的精密性。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "12",
+                "segment_id": "seg_04",
+                "start_sec": 69.52,
+                "end_sec": 75.16,
+                "source_shot_ids": [
+                  "P09",
+                  "P10"
+                ],
+                "intent": "视觉化‘多余水分散湿’及‘维持体温平衡’的生理功能。",
+                "design_rationale": "通过水蒸气的动态消散暗示热量带走，直观呈现‘体温平衡’的结果。",
+                "visual_direction": "中景全景，强调环境氛围与物理现象的互动，节奏平稳。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "13",
+                "segment_id": "seg_04",
+                "start_sec": 75.88,
+                "end_sec": 77.68,
+                "source_shot_ids": [
+                  "P10"
+                ],
+                "intent": "通过缺失蒸腾作用的画面，构建‘如果没有蒸腾作用’的假设情境。",
+                "design_rationale": "利用视觉上的‘无动态’来强调生理机制缺失后的后果，为后续可能的危机或转折做铺垫。",
+                "visual_direction": "固定机位，色调稍显灰暗，营造压抑感以反衬前文的平衡状态。",
+                "is_spotlight": true
+              }
+            ]
+          }
+        }
+      },
+      {
+        "title": "The River · 密西西比河记事",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/The_River_%281938%29.webm",
+        "human_edited": true,
+        "official_gallery": false,
+        "upstream": "94dc8a7fe43a5e0da21e97d5aaf470a39329db3a",
+        "stage1": "local Whisper + FFmpeg cuts + Qwen3-VL captions",
+        "source_sha256": "a878c9ca46545358adfd30fad476f659556f41900bb8a0cbd0d71b71c55a4f3d",
+        "case": "WV03",
+        "observations": {
+          "asr": {
+            "overall_intent": "密西西比河作为北美大陆水脉的宏大叙事",
+            "music_style": "中快速史诗纪录片纯音乐，弦乐铺底、定音鼓推进与铜管齐鸣，庄严壮阔",
+            "chapters": [
+              {
+                "segment_id": "seg_01",
+                "structure_label": "引子",
+                "title": "跨越大陆的河流之源",
+                "summary": "从落基山脉到阿勒格尼山脊，描述密西西比河汇聚全美三分之二流域水源的地理跨度。"
+              },
+              {
+                "segment_id": "seg_02",
+                "structure_label": "概述",
+                "title": "汇聚万千支流奔涌入海",
+                "summary": "列举密西西比河沿途接纳的众多支流名称，展现其作为水系总汇的磅礴气势。"
+              },
+              {
+                "segment_id": "seg_03",
+                "structure_label": "核心章节",
+                "title": "密西西比河的终极归宿",
+                "summary": "描述河流最终流向墨西哥湾，完成从高山冰川到大海的全程旅程。"
+              },
+              {
+                "segment_id": "seg_04",
+                "structure_label": "核心章节",
+                "title": "支流名录的无尽延伸",
+                "summary": "继续列举下游及旁支河流名称，包括黑河、盐河等，体现水系网络的复杂与丰富。"
+              }
+            ],
+            "shots": [
+              {
+                "shot_id": "1",
+                "segment_id": "seg_01",
+                "start_sec": 0.0,
+                "end_sec": 17.0,
+                "source_shot_ids": [
+                  "P01",
+                  "P02"
+                ],
+                "intent": "建立密西西比河源头的广阔地理背景，引出东西向的流域范围。",
+                "design_rationale": "利用长镜头或快速推拉展现从西到东的连续地理变化，配合 ASR 中的方位词构建空间感。",
+                "visual_direction": "广角航拍，由西向东的快速横移，强调地理跨度与宏大感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "2",
+                "segment_id": "seg_01",
+                "start_sec": 17.0,
+                "end_sec": 25.38,
+                "source_shot_ids": [
+                  "P02",
+                  "P03",
+                  "P04"
+                ],
+                "intent": "补充东部和北部的具体源头信息，延续上一镜头的空间叙事。",
+                "design_rationale": "将抽象的州名转化为具体的地貌特征（山脊、平原），通过视觉移动连接不同地理节点。",
+                "visual_direction": "跟随视角，从山脉特写平滑过渡到更广阔的平原视野，节奏保持流动。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "3",
+                "segment_id": "seg_01",
+                "start_sec": 25.38,
+                "end_sec": 32.38,
+                "source_shot_ids": [
+                  "P04",
+                  "P05"
+                ],
+                "intent": "总结前文提到的地理跨度，直观呈现河流最终流向大海及承载水量的核心事实。",
+                "design_rationale": "通过宏观视角将分散的源头汇聚成一条完整的河流，视觉化“携带每一滴水”的概念。",
+                "visual_direction": "大远景航拍，垂直向下或倾斜俯拍，强调河流的长度与入海的动态。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "4",
+                "segment_id": "seg_02",
+                "start_sec": 32.38,
+                "end_sec": 41.04,
+                "source_shot_ids": [
+                  "P05"
+                ],
+                "intent": "具象化 ASR 中列举的各类小型水体（brook, rill, rivulet），强化支流众多的概念。",
+                "design_rationale": "通过微观视角展示无数小水流汇入大流的瞬间，配合语速加快，营造信息密度与节奏感。",
+                "visual_direction": "低角度跟拍或快速剪辑，模拟水流视角，强调“汇聚”的动态节奏。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "5",
+                "segment_id": "seg_02",
+                "start_sec": 41.04,
+                "end_sec": 46.54,
+                "source_shot_ids": [
+                  "P05",
+                  "P06"
+                ],
+                "intent": "总结全段，重申密西西比河作为水系总汇的地位及其承载的庞大水量。",
+                "design_rationale": "从微观的支流汇聚回归宏观的整体视角，完成从局部到整体的叙事闭环，呼应章节标题。",
+                "visual_direction": "大远景航拍，缓慢拉升或环绕拍摄，展现河流的全貌与地理覆盖范围。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "6",
+                "segment_id": "seg_03",
+                "start_sec": 46.54,
+                "end_sec": 47.22,
+                "source_shot_ids": [
+                  "P06"
+                ],
+                "intent": "视觉化呈现密西西比河最终汇入墨西哥湾的地理归宿，呼应章节标题。",
+                "design_rationale": "通过色彩对比（黄褐 vs 蔚蓝）直观表达河流入海的过程，无需文字辅助即可传达“终极归宿”的含义。",
+                "visual_direction": "大远景固定镜头，画面色调由近处的黄褐色渐变为远处的深蓝色，营造宏大终结感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "7",
+                "segment_id": "seg_04",
+                "start_sec": 55.38,
+                "end_sec": 62.38,
+                "source_shot_ids": [
+                  "P06",
+                  "P07",
+                  "P08",
+                  "P09"
+                ],
+                "intent": "通过视觉隐喻（白色浪花、贝壳）具象化 ASR 中提到的黄石河等支流名称及其特征。",
+                "design_rationale": "将抽象的河流名称转化为具体的视觉符号，利用水流的连续性暗示名录的延伸感。",
+                "visual_direction": "动态跟拍镜头，模拟顺流而下的视角，节奏轻快，强调水流的动感与支流的名称意象。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "8",
+                "segment_id": "seg_04",
+                "start_sec": 62.38,
+                "end_sec": 68.84,
+                "source_shot_ids": [
+                  "P09",
+                  "P10",
+                  "P11"
+                ],
+                "intent": "以具象化的航运场景代表詹姆斯河、苏族河等支流，体现水系网络的繁忙与复杂。",
+                "design_rationale": "选取具有代表性的船只作为视觉锚点，避免单纯罗列地名，增强画面的叙事连贯性。",
+                "visual_direction": "中景侧拍，镜头随船只移动，展现河流的宽度与航运活力，氛围开阔而充满历史感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "9",
+                "segment_id": "seg_04",
+                "start_sec": 68.84,
+                "end_sec": 74.88,
+                "source_shot_ids": [
+                  "P11",
+                  "P12",
+                  "P13"
+                ],
+                "intent": "通过盐河、黑河及明尼苏达地区的不同地貌特征，展示支流名录中地理环境的巨大差异。",
+                "design_rationale": "利用冰面与岩石峡谷的强烈视觉反差，直观呈现“盐”、“黑”等名称背后的地理实感。",
+                "visual_direction": "快速剪辑组接，从平缓的冰面瞬间切到险峻的峡谷，节奏紧凑，体现地貌的多样性。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "10",
+                "segment_id": "seg_04",
+                "start_sec": 74.88,
+                "end_sec": 78.0,
+                "source_shot_ids": [
+                  "P13"
+                ],
+                "intent": "以红河等下游支流的宁静景象收尾，呼应“无尽延伸”的主题，留给观众想象空间。",
+                "design_rationale": "通过平静的水面与倒影强化“延伸”的概念，避免画面过于嘈杂，保持叙事的余韵。",
+                "visual_direction": "缓慢推镜头，从远景逐渐拉近至水面细节，营造静谧、深邃的氛围，暗示旅程的延续。",
+                "is_spotlight": false
+              }
+            ]
+          },
+          "visual": {
+            "overall_intent": "展现密西西比河汇聚北美大陆三分之二水系的宏大地理图景与磅礴气势",
+            "music_style": "大提琴铺垫深沉基调，弦乐组层层推进，伴随宏大的管风琴与定音鼓，营造壮阔庄严的听觉空间，纯音乐",
+            "chapters": [
+              {
+                "segment_id": "seg_01",
+                "structure_label": "引子",
+                "title": "跨越大陆的河流史诗",
+                "summary": "从落基山脉到阿勒格尼山脊，描绘密西西比河汇聚全美三分之二水系的地理跨度与源头多样性。"
+              },
+              {
+                "segment_id": "seg_02",
+                "structure_label": "概述",
+                "title": "详细列举源自黄石",
+                "summary": "详细列举源自黄石、明尼苏达及东部各州的众多支流名称，展现密西西比河作为水系总汇的丰富细节。"
+              },
+              {
+                "segment_id": "seg_03",
+                "structure_label": "核心章节",
+                "title": "伊利诺伊等河流",
+                "summary": "聚焦密西西比河上游及北部支流群，包括切尼、黑水、伊利诺伊等河流，展现其从冰川与平原奔涌而下的动态力量。"
+              },
+              {
+                "segment_id": "seg_04",
+                "structure_label": "总结升华",
+                "title": "汇入墨西哥湾的终极归宿",
+                "summary": "视线延伸至东部阿勒格尼水系及最终注入墨西哥湾的命运，完成从源头到终点的完整叙事闭环。"
+              }
+            ],
+            "shots": [
+              {
+                "shot_id": "1",
+                "segment_id": "seg_01",
+                "start_sec": 0.0,
+                "end_sec": 17.0,
+                "source_shot_ids": [
+                  "P01",
+                  "P02"
+                ],
+                "intent": "通过从西到东的空间移动，直观呈现密西西比河水系覆盖的广阔地理范围。",
+                "design_rationale": "利用长镜头的连续性来对应 ASR 中列举的多个地点（爱达荷、落基山、宾夕法尼亚），视觉上构建“跨越大陆”的叙事逻辑。",
+                "visual_direction": "采用广角航拍，镜头自西向东快速平滑推移，展现地理跨度；节奏舒缓宏大，奠定史诗基调。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "2",
+                "segment_id": "seg_01",
+                "start_sec": 17.0,
+                "end_sec": 25.38,
+                "source_shot_ids": [
+                  "P02",
+                  "P03",
+                  "P04"
+                ],
+                "intent": "通过云雾密度的视觉变化，隐喻水流汇聚的过程，强化“从源头到汇聚”的意象。",
+                "design_rationale": "将 ASR 中提到的明尼苏达州与之前的地点串联，利用云量增加暗示水量的累积，为后续河流出现做铺垫。",
+                "visual_direction": "保持航拍视角但速度稍缓，强调云层由薄变厚的动态变化；构图上突出云团的体积感与流动感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "3",
+                "segment_id": "seg_01",
+                "start_sec": 25.38,
+                "end_sec": 32.38,
+                "source_shot_ids": [
+                  "P04",
+                  "P05"
+                ],
+                "intent": "视觉化呈现“携带每一滴水”的概念，展示河流作为总汇的宏大场面。",
+                "design_rationale": "对应 ASR 中提到的距离和水量概念，通过画面清晰度的提升和水流动态的增强，具象化抽象的地理描述。",
+                "visual_direction": "镜头由远及近推进，随后跟随水流方向拉远；节奏加快，突出水流的动态与力量感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "4",
+                "segment_id": "seg_02",
+                "start_sec": 32.38,
+                "end_sec": 41.04,
+                "source_shot_ids": [
+                  "P05"
+                ],
+                "intent": "通过展示河流的绵延不绝，视觉化解释“承载大陆三分之二水流”这一核心事实。",
+                "design_rationale": "将抽象的比例数据转化为具象的河流长度与水量感，为后续列举具体支流做铺垫。",
+                "visual_direction": "中景跟拍，镜头平稳跟随河流走向；节奏稳健，强调河流的连续性与持久力。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "5",
+                "segment_id": "seg_02",
+                "start_sec": 41.04,
+                "end_sec": 46.54,
+                "source_shot_ids": [
+                  "P05",
+                  "P06"
+                ],
+                "intent": "通过具体支流（溪流）的动态细节，引出“所有河流”的概念，强化水系网络的丰富性。",
+                "design_rationale": "对应 ASR 中列举的brook, rill, rivulet等词汇，用微观特写与宏观全景的结合，体现水系的多样性与统一性。",
+                "visual_direction": "特写转全景，利用光影变化和水花飞溅增强动态感；节奏紧凑，配合音乐加快。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "6",
+                "segment_id": "seg_02",
+                "start_sec": 46.54,
+                "end_sec": 47.22,
+                "source_shot_ids": [
+                  "P06"
+                ],
+                "intent": "通过微观视角展示水系的源头活力，为后续列举支流做铺垫。",
+                "design_rationale": "以自然动态的视觉语言呼应“源自黄石”的地理起点，避免静态描述，突出生命力。",
+                "visual_direction": "特写镜头配合快速剪辑，强调水流的动态质感与光影变化，节奏紧凑。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "7",
+                "segment_id": "seg_03",
+                "start_sec": 55.38,
+                "end_sec": 62.38,
+                "source_shot_ids": [
+                  "P06",
+                  "P07",
+                  "P08",
+                  "P09"
+                ],
+                "intent": "视觉化呈现从黄石等上游支流汇聚而来的地理跨度与地貌特征。",
+                "design_rationale": "用连续流动的河面隐喻河流名称的罗列，通过地貌变化暗示不同支流的来源地。",
+                "visual_direction": "平滑的横向运镜或缓慢推近，营造开阔、舒缓的叙事节奏，构图强调水平线条的延伸感。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "8",
+                "segment_id": "seg_03",
+                "start_sec": 62.38,
+                "end_sec": 68.84,
+                "source_shot_ids": [
+                  "P09",
+                  "P10",
+                  "P11"
+                ],
+                "intent": "通过极具冲击力的瀑布画面，具象化切尼、黑水等支流的湍急特性。",
+                "design_rationale": "利用高对比度的光影和飞溅的水花制造视觉张力，对应 ASR 中密集的河流名称列举。",
+                "visual_direction": "仰拍或侧拍结合快速变焦，强调重力作用下的垂直落差与水的冲击力，节奏急促。",
+                "is_spotlight": true
+              },
+              {
+                "shot_id": "9",
+                "segment_id": "seg_03",
+                "start_sec": 68.84,
+                "end_sec": 74.88,
+                "source_shot_ids": [
+                  "P11",
+                  "P12",
+                  "P13"
+                ],
+                "intent": "细腻描绘伊利诺伊、朱迪特等河流在平原与丘陵地带的流动状态。",
+                "design_rationale": "通过水波纹与岸边植被的细微变化，体现河流在不同河段的生态多样性与动态美。",
+                "visual_direction": "低角度跟拍或固定机位长镜头，展现水流在不同地形下的自然律动与时间流逝感。",
+                "is_spotlight": false
+              },
+              {
+                "shot_id": "10",
+                "segment_id": "seg_04",
+                "start_sec": 74.88,
+                "end_sec": 78.0,
+                "source_shot_ids": [
+                  "P13"
+                ],
+                "intent": "视觉闭环，展示东部水系最终汇入墨西哥湾的地理终点，升华主题。",
+                "design_rationale": "以静制动，用广阔的水面与天空呼应“终极归宿”的概念，音乐在此处渐弱收尾。",
+                "visual_direction": "大远景缓慢拉远或升格镜头，营造宏大、静谧且充满宿命感的氛围，构图追求对称与平衡。",
+                "is_spotlight": true
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "videoagent_multicam": {
+    "video_decoded": true,
+    "duration_seconds": 16.792,
+    "duration_27_to_33_seconds": false,
+    "camera_count": 1,
+    "used_cameras": [
+      "cam4"
+    ],
+    "camera_count_at_least_3": false,
+    "cut_count": 3,
+    "max_sync_error_seconds": 171.041,
+    "picture_seconds_within_250ms_of_live_mix": 0,
+    "picture_sync_fraction": 0.0,
+    "independent_offsets_used_for_scoring_only": true,
+    "indexed_source_segments": {
+      "cam1": 20,
+      "cam3": 20,
+      "cam2": 19,
+      "cam4": 20
+    },
+    "indexed_segment_count": 79,
+    "case": "03",
+    "acceptance": "Failed duration, camera diversity and picture/music sync"
+  },
+  "arcreel_local_revision": {
+    "edit": {
+      "shot": "E1S01",
+      "field": "voiceover_text",
+      "before": "从一颗生豆开始。",
+      "after": "从烘焙过的咖啡豆开始。"
+    },
+    "changed_script_fields": [
+      [
+        "E1S01",
+        "voiceover_text"
+      ]
+    ],
+    "changed_draft_subtitle_cues": 1,
+    "identical_generated_media_files": 8,
+    "native_tools": [
+      "get_episode_script",
+      "patch_episode_script",
+      "read_timeline",
+      "render_final_cut",
+      "export_jianying_draft"
+    ]
+  },
+  "openstoryline_reuse": {
+    "case": "ISS Vlog",
+    "duration_seconds": 33.367,
+    "target_duration_seconds": [
+      35,
+      55
+    ],
+    "acceptance": "Native workflow rendered. An unrelated audio opening and a late self-introduction remained."
+  }
+}
