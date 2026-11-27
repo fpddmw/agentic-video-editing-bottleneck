@@ -1,0 +1,652 @@
+[
+  {
+    "id": "R01",
+    "pool": "roman",
+    "query": "Time lapse showing the Roman telescope being assembled in a clean room, with visible progression",
+    "full": [
+      [
+        "assembly",
+        18,
+        27
+      ],
+      [
+        "assembly",
+        42,
+        59
+      ],
+      [
+        "assembly",
+        59,
+        68
+      ],
+      [
+        "assembly",
+        69,
+        97
+      ]
+    ],
+    "partial": [
+      [
+        "propulsion",
+        18,
+        27
+      ],
+      [
+        "propulsion",
+        130,
+        149
+      ]
+    ],
+    "topic": [
+      [
+        "hardware",
+        28,
+        38
+      ],
+      [
+        "assembly",
+        31,
+        42
+      ]
+    ],
+    "note": "Same topic static or normal-speed shots are not time lapse."
+  },
+  {
+    "id": "R02",
+    "pool": "roman",
+    "query": "Cleanroom technicians working directly around the silver telescope hardware",
+    "full": [
+      [
+        "hardware",
+        80,
+        88
+      ],
+      [
+        "propulsion",
+        44,
+        56
+      ],
+      [
+        "propulsion",
+        63,
+        81
+      ],
+      [
+        "propulsion",
+        116,
+        123
+      ],
+      [
+        "propulsion",
+        135,
+        150
+      ],
+      [
+        "assembly",
+        44,
+        58
+      ],
+      [
+        "assembly",
+        61,
+        67
+      ]
+    ],
+    "partial": [
+      [
+        "hardware",
+        28,
+        34
+      ],
+      [
+        "hardware",
+        63,
+        68
+      ]
+    ],
+    "topic": [
+      [
+        "propulsion",
+        87,
+        93
+      ],
+      [
+        "assembly",
+        35,
+        41
+      ]
+    ]
+  },
+  {
+    "id": "R03",
+    "pool": "roman",
+    "query": "A large component suspended from a hoist in the cleanroom with the crew beneath or nearby",
+    "full": [
+      [
+        "propulsion",
+        18,
+        27
+      ],
+      [
+        "propulsion",
+        126,
+        137
+      ],
+      [
+        "propulsion",
+        140,
+        149
+      ],
+      [
+        "assembly",
+        47,
+        59
+      ]
+    ],
+    "partial": [
+      [
+        "propulsion",
+        62,
+        70
+      ],
+      [
+        "hardware",
+        71,
+        78
+      ]
+    ],
+    "topic": [
+      [
+        "hardware",
+        31,
+        38
+      ],
+      [
+        "propulsion",
+        105,
+        112
+      ]
+    ]
+  },
+  {
+    "id": "R04",
+    "pool": "roman",
+    "query": "Wrapped silver telescope hardware moves out of a giant rounded doorway with several workers",
+    "full": [
+      [
+        "hardware",
+        61,
+        69
+      ]
+    ],
+    "partial": [
+      [
+        "hardware",
+        70,
+        78
+      ],
+      [
+        "propulsion",
+        64,
+        78
+      ]
+    ],
+    "topic": [
+      [
+        "assembly",
+        29,
+        41
+      ],
+      [
+        "hardware",
+        89,
+        94
+      ]
+    ]
+  },
+  {
+    "id": "R05",
+    "pool": "roman",
+    "query": "The black folded deployable aperture cover opens in a test chamber",
+    "full": [
+      [
+        "hardware",
+        48,
+        58
+      ]
+    ],
+    "partial": [
+      [
+        "hardware",
+        42,
+        48
+      ]
+    ],
+    "topic": [
+      [
+        "hardware",
+        82,
+        94
+      ],
+      [
+        "assembly",
+        34,
+        43
+      ]
+    ]
+  },
+  {
+    "id": "R06",
+    "pool": "roman",
+    "query": "Engineers in white suits work close-up on a round assembly with visible cables",
+    "full": [
+      [
+        "hardware",
+        82,
+        89
+      ],
+      [
+        "propulsion",
+        115,
+        123
+      ],
+      [
+        "propulsion",
+        156,
+        171
+      ]
+    ],
+    "partial": [
+      [
+        "propulsion",
+        63,
+        80
+      ],
+      [
+        "propulsion",
+        128,
+        136
+      ]
+    ],
+    "topic": [
+      [
+        "assembly",
+        45,
+        55
+      ],
+      [
+        "hardware",
+        32,
+        38
+      ]
+    ]
+  },
+  {
+    "id": "R07",
+    "pool": "roman",
+    "query": "Animation showing the spacecraft against a black background in space",
+    "full": [
+      [
+        "propulsion",
+        87,
+        94
+      ],
+      [
+        "propulsion",
+        107,
+        114
+      ],
+      [
+        "propulsion",
+        174,
+        189
+      ]
+    ],
+    "partial": [
+      [
+        "hardware",
+        96,
+        103
+      ]
+    ],
+    "topic": [
+      [
+        "hardware",
+        22,
+        38
+      ],
+      [
+        "assembly",
+        33,
+        42
+      ]
+    ]
+  },
+  {
+    "id": "R08",
+    "pool": "roman",
+    "query": "A blue-lit array of small square lights at the end of the hardware highlights",
+    "full": [
+      [
+        "hardware",
+        96,
+        103
+      ]
+    ],
+    "partial": [],
+    "topic": [
+      [
+        "hardware",
+        89,
+        95
+      ]
+    ]
+  },
+  {
+    "id": "R09",
+    "pool": "roman",
+    "query": "A person steps onto the lunar surface beside a lunar rover",
+    "full": [],
+    "partial": [],
+    "topic": [
+      [
+        "propulsion",
+        174,
+        189
+      ]
+    ]
+  },
+  {
+    "id": "R10",
+    "pool": "roman",
+    "query": "An underwater diver adjusts the Roman telescope in a pool with visible bubbles",
+    "full": [],
+    "partial": [],
+    "topic": [
+      [
+        "hardware",
+        41,
+        48
+      ],
+      [
+        "hardware",
+        82,
+        89
+      ]
+    ]
+  },
+  {
+    "id": "O01",
+    "pool": "orbit",
+    "query": "Don Pettit lifts the transparent open cup to his lips and drinks in microgravity",
+    "full": [
+      [
+        "take_38",
+        10.5,
+        15.9
+      ]
+    ],
+    "partial": [
+      [
+        "take_38",
+        4,
+        10.5
+      ]
+    ],
+    "topic": [
+      [
+        "take_61",
+        3,
+        13
+      ],
+      [
+        "take_82",
+        5,
+        15
+      ]
+    ]
+  },
+  {
+    "id": "O02",
+    "pool": "orbit",
+    "query": "Close-up of a thin tube adding liquid to a clear container, with the liquid spreading",
+    "full": [
+      [
+        "take_61",
+        2.5,
+        8
+      ]
+    ],
+    "partial": [
+      [
+        "take_61",
+        8,
+        13
+      ]
+    ],
+    "topic": [
+      [
+        "take_38",
+        0,
+        9
+      ]
+    ]
+  },
+  {
+    "id": "O03",
+    "pool": "orbit",
+    "query": "An unobstructed clear container stays put as a thin tube is withdrawn to the right",
+    "full": [
+      [
+        "take_61",
+        10.1,
+        13.2
+      ]
+    ],
+    "partial": [
+      [
+        "take_61",
+        3,
+        9
+      ]
+    ],
+    "topic": [
+      [
+        "take_38",
+        8,
+        13
+      ]
+    ]
+  },
+  {
+    "id": "O04",
+    "pool": "orbit",
+    "query": "Hands adjust a LEGO pulley or moving mechanism on a blue workbench",
+    "full": [
+      [
+        "take_14",
+        3,
+        9
+      ],
+      [
+        "take_14",
+        9,
+        16
+      ]
+    ],
+    "partial": [
+      [
+        "take_14",
+        0,
+        2.2
+      ]
+    ],
+    "topic": [
+      [
+        "take_82",
+        0,
+        15
+      ]
+    ]
+  },
+  {
+    "id": "O05",
+    "pool": "orbit",
+    "query": "A speaker directly tells the camera his name is Don Pettit and that he is on the International Space Station",
+    "full": [
+      [
+        "take_82",
+        0,
+        5
+      ]
+    ],
+    "partial": [
+      [
+        "take_82",
+        5,
+        14.9
+      ]
+    ],
+    "topic": [
+      [
+        "take_14",
+        0,
+        2.2
+      ],
+      [
+        "take_38",
+        0,
+        9
+      ]
+    ],
+    "channel": "speech"
+  },
+  {
+    "id": "O06",
+    "pool": "orbit",
+    "query": "The speaker says that crew drink fluids from bags through a straw",
+    "full": [
+      [
+        "take_61",
+        0,
+        11
+      ]
+    ],
+    "partial": [
+      [
+        "take_61",
+        11,
+        15.9
+      ]
+    ],
+    "topic": [
+      [
+        "take_82",
+        5,
+        14.9
+      ],
+      [
+        "take_38",
+        10.5,
+        15.9
+      ]
+    ],
+    "channel": "speech"
+  },
+  {
+    "id": "O07",
+    "pool": "orbit",
+    "query": "The astronaut holds a transparent wedge-shaped cup in front of his torso and points to it",
+    "full": [
+      [
+        "take_38",
+        6,
+        10.1
+      ]
+    ],
+    "partial": [
+      [
+        "take_38",
+        0,
+        6
+      ],
+      [
+        "take_38",
+        10.5,
+        15.9
+      ]
+    ],
+    "topic": [
+      [
+        "take_61",
+        2.5,
+        13.2
+      ]
+    ]
+  },
+  {
+    "id": "O08",
+    "pool": "orbit",
+    "query": "A scientific visualization with many thin white curved paths on a dark background and a small inset",
+    "full": [
+      [
+        "take_46",
+        0,
+        12.9
+      ]
+    ],
+    "partial": [],
+    "topic": [
+      [
+        "take_14",
+        3,
+        12
+      ]
+    ]
+  },
+  {
+    "id": "O09",
+    "pool": "orbit",
+    "query": "Two astronauts toast each other with clear cups while both appear in the same frame",
+    "full": [],
+    "partial": [
+      [
+        "take_38",
+        10.5,
+        15.9
+      ]
+    ],
+    "topic": [
+      [
+        "take_82",
+        0,
+        15
+      ]
+    ]
+  },
+  {
+    "id": "O10",
+    "pool": "orbit",
+    "query": "Pettit opens and drinks from a brown sealed foil pouch on camera",
+    "full": [],
+    "partial": [
+      [
+        "take_38",
+        10.5,
+        15.9
+      ],
+      [
+        "take_61",
+        0,
+        11
+      ]
+    ],
+    "topic": [
+      [
+        "take_82",
+        5,
+        14.9
+      ]
+    ]
+  }
+]

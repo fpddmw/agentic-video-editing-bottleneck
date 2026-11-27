@@ -1,0 +1,2767 @@
+{
+  "method": "qwen-video",
+  "candidate_count": 51,
+  "hits": {
+    "all": {
+      "hit@1": 7,
+      "hit@5": 14,
+      "hit@10": 15,
+      "eligible": 16
+    },
+    "visual": {
+      "hit@1": 7,
+      "hit@5": 12,
+      "hit@10": 13,
+      "eligible": 14
+    }
+  },
+  "queries": [
+    {
+      "id": "R01",
+      "query": "Time lapse showing the Roman telescope being assembled in a clean room, with visible progression",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "assembly_3",
+          "source": "assembly",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.602526,
+          "match_grade": 1,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                31,
+                42
+              ],
+              "tiou": 0.75,
+              "fraction_of_marked_event": 0.8182
+            }
+          ]
+        },
+        {
+          "id": "hardware_4",
+          "source": "hardware",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.567181,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_3",
+          "source": "hardware",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.562307,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                28,
+                38
+              ],
+              "tiou": 0.6667,
+              "fraction_of_marked_event": 0.8
+            }
+          ]
+        },
+        {
+          "id": "hardware_8",
+          "source": "hardware",
+          "start": 80.0,
+          "end": 90.0,
+          "score": 0.561487,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_4",
+          "source": "assembly",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.554247,
+          "match_grade": 3,
+          "best_tiou": 0.4211,
+          "matching_intervals": [
+            {
+              "truth": [
+                42,
+                59
+              ],
+              "tiou": 0.4211,
+              "fraction_of_marked_event": 0.4706
+            }
+          ]
+        },
+        {
+          "id": "assembly_8",
+          "source": "assembly",
+          "start": 80.0,
+          "end": 90.0,
+          "score": 0.554005,
+          "match_grade": 3,
+          "best_tiou": 0.3571,
+          "matching_intervals": [
+            {
+              "truth": [
+                69,
+                97
+              ],
+              "tiou": 0.3571,
+              "fraction_of_marked_event": 0.3571
+            }
+          ]
+        },
+        {
+          "id": "propulsion_1",
+          "source": "propulsion",
+          "start": 10.0,
+          "end": 20.0,
+          "score": 0.551271,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_15",
+          "source": "propulsion",
+          "start": 150.0,
+          "end": 160.0,
+          "score": 0.546402,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_0",
+          "source": "assembly",
+          "start": 0.0,
+          "end": 10.0,
+          "score": 0.545183,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_2",
+          "source": "assembly",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.540999,
+          "match_grade": 3,
+          "best_tiou": 0.5833,
+          "matching_intervals": [
+            {
+              "truth": [
+                18,
+                27
+              ],
+              "tiou": 0.5833,
+              "fraction_of_marked_event": 0.7778
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "query": "Cleanroom technicians working directly around the silver telescope hardware",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "hardware_8",
+          "source": "hardware",
+          "start": 80.0,
+          "end": 90.0,
+          "score": 0.610061,
+          "match_grade": 3,
+          "best_tiou": 0.8,
+          "matching_intervals": [
+            {
+              "truth": [
+                80,
+                88
+              ],
+              "tiou": 0.8,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "assembly_4",
+          "source": "assembly",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.605353,
+          "match_grade": 3,
+          "best_tiou": 0.3333,
+          "matching_intervals": [
+            {
+              "truth": [
+                44,
+                58
+              ],
+              "tiou": 0.3333,
+              "fraction_of_marked_event": 0.4286
+            }
+          ]
+        },
+        {
+          "id": "hardware_4",
+          "source": "hardware",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.600329,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_7",
+          "source": "propulsion",
+          "start": 70.0,
+          "end": 80.0,
+          "score": 0.598606,
+          "match_grade": 3,
+          "best_tiou": 0.5556,
+          "matching_intervals": [
+            {
+              "truth": [
+                63,
+                81
+              ],
+              "tiou": 0.5556,
+              "fraction_of_marked_event": 0.5556
+            }
+          ]
+        },
+        {
+          "id": "propulsion_2",
+          "source": "propulsion",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.590274,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_2",
+          "source": "assembly",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.586823,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_5",
+          "source": "propulsion",
+          "start": 50.0,
+          "end": 60.0,
+          "score": 0.586139,
+          "match_grade": 3,
+          "best_tiou": 0.375,
+          "matching_intervals": [
+            {
+              "truth": [
+                44,
+                56
+              ],
+              "tiou": 0.375,
+              "fraction_of_marked_event": 0.5
+            }
+          ]
+        },
+        {
+          "id": "assembly_3",
+          "source": "assembly",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.583815,
+          "match_grade": 1,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                35,
+                41
+              ],
+              "tiou": 0.4545,
+              "fraction_of_marked_event": 0.8333
+            }
+          ]
+        },
+        {
+          "id": "propulsion_4",
+          "source": "propulsion",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.579052,
+          "match_grade": 3,
+          "best_tiou": 0.375,
+          "matching_intervals": [
+            {
+              "truth": [
+                44,
+                56
+              ],
+              "tiou": 0.375,
+              "fraction_of_marked_event": 0.5
+            }
+          ]
+        },
+        {
+          "id": "assembly_6",
+          "source": "assembly",
+          "start": 60.0,
+          "end": 70.0,
+          "score": 0.578955,
+          "match_grade": 3,
+          "best_tiou": 0.6,
+          "matching_intervals": [
+            {
+              "truth": [
+                61,
+                67
+              ],
+              "tiou": 0.6,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "query": "A large component suspended from a hoist in the cleanroom with the crew beneath or nearby",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "propulsion_1",
+          "source": "propulsion",
+          "start": 10.0,
+          "end": 20.0,
+          "score": 0.669886,
+          "match_grade": 0,
+          "best_tiou": 0.1176,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_13",
+          "source": "propulsion",
+          "start": 130.0,
+          "end": 140.0,
+          "score": 0.665339,
+          "match_grade": 3,
+          "best_tiou": 0.5,
+          "matching_intervals": [
+            {
+              "truth": [
+                126,
+                137
+              ],
+              "tiou": 0.5,
+              "fraction_of_marked_event": 0.6364
+            }
+          ]
+        },
+        {
+          "id": "hardware_4",
+          "source": "hardware",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.654361,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_2",
+          "source": "propulsion",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.647321,
+          "match_grade": 3,
+          "best_tiou": 0.5833,
+          "matching_intervals": [
+            {
+              "truth": [
+                18,
+                27
+              ],
+              "tiou": 0.5833,
+              "fraction_of_marked_event": 0.7778
+            }
+          ]
+        },
+        {
+          "id": "assembly_7",
+          "source": "assembly",
+          "start": 70.0,
+          "end": 80.0,
+          "score": 0.62513,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_4",
+          "source": "assembly",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.620097,
+          "match_grade": 0,
+          "best_tiou": 0.1579,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_8",
+          "source": "assembly",
+          "start": 80.0,
+          "end": 90.0,
+          "score": 0.610535,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_3",
+          "source": "hardware",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.608623,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                31,
+                38
+              ],
+              "tiou": 0.7,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "propulsion_14",
+          "source": "propulsion",
+          "start": 140.0,
+          "end": 150.0,
+          "score": 0.602344,
+          "match_grade": 3,
+          "best_tiou": 0.9,
+          "matching_intervals": [
+            {
+              "truth": [
+                140,
+                149
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "propulsion_15",
+          "source": "propulsion",
+          "start": 150.0,
+          "end": 160.0,
+          "score": 0.597211,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "query": "Wrapped silver telescope hardware moves out of a giant rounded doorway with several workers",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "hardware_4",
+          "source": "hardware",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.583424,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_6",
+          "source": "hardware",
+          "start": 60.0,
+          "end": 70.0,
+          "score": 0.579956,
+          "match_grade": 3,
+          "best_tiou": 0.8,
+          "matching_intervals": [
+            {
+              "truth": [
+                61,
+                69
+              ],
+              "tiou": 0.8,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "assembly_3",
+          "source": "assembly",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.569022,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                29,
+                41
+              ],
+              "tiou": 0.8333,
+              "fraction_of_marked_event": 0.8333
+            }
+          ]
+        },
+        {
+          "id": "hardware_7",
+          "source": "hardware",
+          "start": 70.0,
+          "end": 80.0,
+          "score": 0.560361,
+          "match_grade": 2,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                70,
+                78
+              ],
+              "tiou": 0.8,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "assembly_4",
+          "source": "assembly",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.558514,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_2",
+          "source": "assembly",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.545418,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_8",
+          "source": "assembly",
+          "start": 80.0,
+          "end": 90.0,
+          "score": 0.537119,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_15",
+          "source": "propulsion",
+          "start": 150.0,
+          "end": 160.0,
+          "score": 0.535909,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_3",
+          "source": "hardware",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.535273,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_5",
+          "source": "assembly",
+          "start": 50.0,
+          "end": 60.0,
+          "score": 0.532383,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "query": "The black folded deployable aperture cover opens in a test chamber",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "hardware_5",
+          "source": "hardware",
+          "start": 50.0,
+          "end": 60.0,
+          "score": 0.544765,
+          "match_grade": 3,
+          "best_tiou": 0.6667,
+          "matching_intervals": [
+            {
+              "truth": [
+                48,
+                58
+              ],
+              "tiou": 0.6667,
+              "fraction_of_marked_event": 0.8
+            }
+          ]
+        },
+        {
+          "id": "propulsion_13",
+          "source": "propulsion",
+          "start": 130.0,
+          "end": 140.0,
+          "score": 0.508752,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_1",
+          "source": "propulsion",
+          "start": 10.0,
+          "end": 20.0,
+          "score": 0.497874,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_3",
+          "source": "assembly",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.485402,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                34,
+                43
+              ],
+              "tiou": 0.4615,
+              "fraction_of_marked_event": 0.6667
+            }
+          ]
+        },
+        {
+          "id": "assembly_9",
+          "source": "assembly",
+          "start": 90.0,
+          "end": 104.0,
+          "score": 0.481375,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_0",
+          "source": "assembly",
+          "start": 0.0,
+          "end": 10.0,
+          "score": 0.478501,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_4",
+          "source": "hardware",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.469581,
+          "match_grade": 2,
+          "best_tiou": 0.1111,
+          "matching_intervals": [
+            {
+              "truth": [
+                42,
+                48
+              ],
+              "tiou": 0.6,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "assembly_5",
+          "source": "assembly",
+          "start": 50.0,
+          "end": 60.0,
+          "score": 0.467122,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_17",
+          "source": "propulsion",
+          "start": 170.0,
+          "end": 180.0,
+          "score": 0.4668,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_3",
+          "source": "hardware",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.464135,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "query": "Engineers in white suits work close-up on a round assembly with visible cables",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "propulsion_7",
+          "source": "propulsion",
+          "start": 70.0,
+          "end": 80.0,
+          "score": 0.585224,
+          "match_grade": 2,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                63,
+                80
+              ],
+              "tiou": 0.5882,
+              "fraction_of_marked_event": 0.5882
+            }
+          ]
+        },
+        {
+          "id": "propulsion_4",
+          "source": "propulsion",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.569535,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_2",
+          "source": "propulsion",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.568298,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_5",
+          "source": "propulsion",
+          "start": 50.0,
+          "end": 60.0,
+          "score": 0.561105,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_6",
+          "source": "assembly",
+          "start": 60.0,
+          "end": 70.0,
+          "score": 0.551493,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_12",
+          "source": "propulsion",
+          "start": 120.0,
+          "end": 130.0,
+          "score": 0.539806,
+          "match_grade": 0,
+          "best_tiou": 0.2,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_8",
+          "source": "hardware",
+          "start": 80.0,
+          "end": 90.0,
+          "score": 0.538123,
+          "match_grade": 3,
+          "best_tiou": 0.7,
+          "matching_intervals": [
+            {
+              "truth": [
+                82,
+                89
+              ],
+              "tiou": 0.7,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "propulsion_1",
+          "source": "propulsion",
+          "start": 10.0,
+          "end": 20.0,
+          "score": 0.529172,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_1",
+          "source": "assembly",
+          "start": 10.0,
+          "end": 20.0,
+          "score": 0.527177,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_16",
+          "source": "propulsion",
+          "start": 160.0,
+          "end": 170.0,
+          "score": 0.525061,
+          "match_grade": 3,
+          "best_tiou": 0.6667,
+          "matching_intervals": [
+            {
+              "truth": [
+                156,
+                171
+              ],
+              "tiou": 0.6667,
+              "fraction_of_marked_event": 0.6667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "query": "Animation showing the spacecraft against a black background in space",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "propulsion_18",
+          "source": "propulsion",
+          "start": 180.0,
+          "end": 190.0,
+          "score": 0.65565,
+          "match_grade": 3,
+          "best_tiou": 0.5625,
+          "matching_intervals": [
+            {
+              "truth": [
+                174,
+                189
+              ],
+              "tiou": 0.5625,
+              "fraction_of_marked_event": 0.6
+            }
+          ]
+        },
+        {
+          "id": "propulsion_10",
+          "source": "propulsion",
+          "start": 100.0,
+          "end": 110.0,
+          "score": 0.648325,
+          "match_grade": 0,
+          "best_tiou": 0.2143,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_19",
+          "source": "propulsion",
+          "start": 190.0,
+          "end": 200.0,
+          "score": 0.621877,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_0",
+          "source": "assembly",
+          "start": 0.0,
+          "end": 10.0,
+          "score": 0.618665,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_17",
+          "source": "propulsion",
+          "start": 170.0,
+          "end": 180.0,
+          "score": 0.602904,
+          "match_grade": 3,
+          "best_tiou": 0.3158,
+          "matching_intervals": [
+            {
+              "truth": [
+                174,
+                189
+              ],
+              "tiou": 0.3158,
+              "fraction_of_marked_event": 0.4
+            }
+          ]
+        },
+        {
+          "id": "hardware_10",
+          "source": "hardware",
+          "start": 100.0,
+          "end": 109.0,
+          "score": 0.553029,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_9",
+          "source": "propulsion",
+          "start": 90.0,
+          "end": 100.0,
+          "score": 0.533957,
+          "match_grade": 0,
+          "best_tiou": 0.3077,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_9",
+          "source": "assembly",
+          "start": 90.0,
+          "end": 104.0,
+          "score": 0.529038,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_0",
+          "source": "propulsion",
+          "start": 0.0,
+          "end": 10.0,
+          "score": 0.510097,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_0",
+          "source": "hardware",
+          "start": 0.0,
+          "end": 10.0,
+          "score": 0.491284,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "query": "A blue-lit array of small square lights at the end of the hardware highlights",
+      "pool": "roman",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "hardware_10",
+          "source": "hardware",
+          "start": 100.0,
+          "end": 109.0,
+          "score": 0.426854,
+          "match_grade": 0,
+          "best_tiou": 0.2308,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_3",
+          "source": "hardware",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.324586,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_15",
+          "source": "propulsion",
+          "start": 150.0,
+          "end": 160.0,
+          "score": 0.313524,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_11",
+          "source": "propulsion",
+          "start": 110.0,
+          "end": 120.0,
+          "score": 0.310971,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_0",
+          "source": "hardware",
+          "start": 0.0,
+          "end": 10.0,
+          "score": 0.305081,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_17",
+          "source": "propulsion",
+          "start": 170.0,
+          "end": 180.0,
+          "score": 0.304725,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_0",
+          "source": "assembly",
+          "start": 0.0,
+          "end": 10.0,
+          "score": 0.30397,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_2",
+          "source": "assembly",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.299144,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_1",
+          "source": "propulsion",
+          "start": 10.0,
+          "end": 20.0,
+          "score": 0.291255,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_4",
+          "source": "hardware",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.28937,
+          "match_grade": 0,
+          "best_tiou": 0.0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "query": "A person steps onto the lunar surface beside a lunar rover",
+      "pool": "roman",
+      "answer_exists": false,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "assembly_6",
+          "source": "assembly",
+          "start": 60.0,
+          "end": 70.0,
+          "score": 0.480455,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_6",
+          "source": "hardware",
+          "start": 60.0,
+          "end": 70.0,
+          "score": 0.448727,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_14",
+          "source": "propulsion",
+          "start": 140.0,
+          "end": 150.0,
+          "score": 0.447401,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_6",
+          "source": "propulsion",
+          "start": 60.0,
+          "end": 70.0,
+          "score": 0.436088,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_2",
+          "source": "propulsion",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.434583,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_1",
+          "source": "propulsion",
+          "start": 10.0,
+          "end": 20.0,
+          "score": 0.426766,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_11",
+          "source": "propulsion",
+          "start": 110.0,
+          "end": 120.0,
+          "score": 0.423988,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_9",
+          "source": "assembly",
+          "start": 90.0,
+          "end": 104.0,
+          "score": 0.419756,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_2",
+          "source": "assembly",
+          "start": 20.0,
+          "end": 30.0,
+          "score": 0.414211,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_7",
+          "source": "hardware",
+          "start": 70.0,
+          "end": 80.0,
+          "score": 0.413441,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "query": "An underwater diver adjusts the Roman telescope in a pool with visible bubbles",
+      "pool": "roman",
+      "answer_exists": false,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "hardware_4",
+          "source": "hardware",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.391521,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                41,
+                48
+              ],
+              "tiou": 0.7,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "assembly_3",
+          "source": "assembly",
+          "start": 30.0,
+          "end": 40.0,
+          "score": 0.389284,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "assembly_4",
+          "source": "assembly",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.386017,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_8",
+          "source": "hardware",
+          "start": 80.0,
+          "end": 90.0,
+          "score": 0.384813,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                82,
+                89
+              ],
+              "tiou": 0.7,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "hardware_9",
+          "source": "hardware",
+          "start": 90.0,
+          "end": 100.0,
+          "score": 0.378437,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_13",
+          "source": "propulsion",
+          "start": 130.0,
+          "end": 140.0,
+          "score": 0.373858,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_15",
+          "source": "propulsion",
+          "start": 150.0,
+          "end": 160.0,
+          "score": 0.372436,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_4",
+          "source": "propulsion",
+          "start": 40.0,
+          "end": 50.0,
+          "score": 0.369789,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "hardware_10",
+          "source": "hardware",
+          "start": 100.0,
+          "end": 109.0,
+          "score": 0.368099,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "propulsion_12",
+          "source": "propulsion",
+          "start": 120.0,
+          "end": 130.0,
+          "score": 0.360016,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O01",
+      "query": "Don Pettit lifts the transparent open cup to his lips and drinks in microgravity",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.700947,
+          "match_grade": 3,
+          "best_tiou": 0.9,
+          "matching_intervals": [
+            {
+              "truth": [
+                10.5,
+                15.9
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.648553,
+          "match_grade": 2,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                4,
+                10.5
+              ],
+              "tiou": 0.5714,
+              "fraction_of_marked_event": 0.9231
+            }
+          ]
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.562014,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                5,
+                15
+              ],
+              "tiou": 0.5,
+              "fraction_of_marked_event": 0.5
+            }
+          ]
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.524994,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.466031,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.450665,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.398302,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                3,
+                13
+              ],
+              "tiou": 0.5385,
+              "fraction_of_marked_event": 0.7
+            }
+          ]
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.353193,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.282504,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.27945,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O02",
+      "query": "Close-up of a thin tube adding liquid to a clear container, with the liquid spreading",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.595839,
+          "match_grade": 2,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                8,
+                13
+              ],
+              "tiou": 0.375,
+              "fraction_of_marked_event": 0.6
+            }
+          ]
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.58144,
+          "match_grade": 3,
+          "best_tiou": 0.55,
+          "matching_intervals": [
+            {
+              "truth": [
+                2.5,
+                8
+              ],
+              "tiou": 0.55,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.42599,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.421945,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.415059,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                9
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.396134,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.394899,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.289412,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.289175,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.276118,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O03",
+      "query": "An unobstructed clear container stays put as a thin tube is withdrawn to the right",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.600719,
+          "match_grade": 2,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                3,
+                9
+              ],
+              "tiou": 0.6,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.532635,
+          "match_grade": 3,
+          "best_tiou": 0.5167,
+          "matching_intervals": [
+            {
+              "truth": [
+                10.1,
+                13.2
+              ],
+              "tiou": 0.5167,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.462208,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.460425,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.396092,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.385272,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.368735,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                8,
+                13
+              ],
+              "tiou": 0.375,
+              "fraction_of_marked_event": 0.6
+            }
+          ]
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.348456,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.333175,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.327314,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O04",
+      "query": "Hands adjust a LEGO pulley or moving mechanism on a blue workbench",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.567097,
+          "match_grade": 3,
+          "best_tiou": 0.8571,
+          "matching_intervals": [
+            {
+              "truth": [
+                9,
+                16
+              ],
+              "tiou": 0.8571,
+              "fraction_of_marked_event": 0.8571
+            }
+          ]
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.491519,
+          "match_grade": 3,
+          "best_tiou": 0.6,
+          "matching_intervals": [
+            {
+              "truth": [
+                3,
+                9
+              ],
+              "tiou": 0.6,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.331143,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                15
+              ],
+              "tiou": 0.6667,
+              "fraction_of_marked_event": 0.6667
+            }
+          ]
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.32148,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                15
+              ],
+              "tiou": 0.3333,
+              "fraction_of_marked_event": 0.3333
+            }
+          ]
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.292622,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.26648,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.243351,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.23765,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.228193,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.18965,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O05",
+      "query": "A speaker directly tells the camera his name is Don Pettit and that he is on the International Space Station",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "speech",
+      "rankings": [
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.613406,
+          "match_grade": 2,
+          "best_tiou": 0.0,
+          "matching_intervals": [
+            {
+              "truth": [
+                5,
+                14.9
+              ],
+              "tiou": 0.49,
+              "fraction_of_marked_event": 0.4949
+            }
+          ]
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.605443,
+          "match_grade": 3,
+          "best_tiou": 0.5,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                5
+              ],
+              "tiou": 0.5,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.554946,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                9
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.511045,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.507148,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                2.2
+              ],
+              "tiou": 0.22,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.330617,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.298462,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.291816,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.290753,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.28999,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O06",
+      "query": "The speaker says that crew drink fluids from bags through a straw",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "speech",
+      "rankings": [
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.512389,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                10.5,
+                15.9
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.47755,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.440132,
+          "match_grade": 3,
+          "best_tiou": 0.9091,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                11
+              ],
+              "tiou": 0.9091,
+              "fraction_of_marked_event": 0.9091
+            }
+          ]
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.43797,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                5,
+                14.9
+              ],
+              "tiou": 0.49,
+              "fraction_of_marked_event": 0.4949
+            }
+          ]
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.431436,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.399623,
+          "match_grade": 2,
+          "best_tiou": 0.0625,
+          "matching_intervals": [
+            {
+              "truth": [
+                11,
+                15.9
+              ],
+              "tiou": 0.8167,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.373842,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.335697,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.292161,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.284899,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O07",
+      "query": "The astronaut holds a transparent wedge-shaped cup in front of his torso and points to it",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.648029,
+          "match_grade": 3,
+          "best_tiou": 0.396,
+          "matching_intervals": [
+            {
+              "truth": [
+                6,
+                10.1
+              ],
+              "tiou": 0.396,
+              "fraction_of_marked_event": 0.9756
+            }
+          ]
+        },
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.614088,
+          "match_grade": 2,
+          "best_tiou": 0.01,
+          "matching_intervals": [
+            {
+              "truth": [
+                10.5,
+                15.9
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.607766,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.588073,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.5296,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.486486,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.432223,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                2.5,
+                13.2
+              ],
+              "tiou": 0.5682,
+              "fraction_of_marked_event": 0.7009
+            }
+          ]
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.391217,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.332796,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.331589,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O08",
+      "query": "A scientific visualization with many thin white curved paths on a dark background and a small inset",
+      "pool": "orbit",
+      "answer_exists": true,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.618367,
+          "match_grade": 3,
+          "best_tiou": 0.2231,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                12.9
+              ],
+              "tiou": 0.2231,
+              "fraction_of_marked_event": 0.2248
+            }
+          ]
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.608319,
+          "match_grade": 3,
+          "best_tiou": 0.7752,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                12.9
+              ],
+              "tiou": 0.7752,
+              "fraction_of_marked_event": 0.7752
+            }
+          ]
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.351272,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.347345,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.312982,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                3,
+                12
+              ],
+              "tiou": 0.5833,
+              "fraction_of_marked_event": 0.7778
+            }
+          ]
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.301781,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.279787,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.265484,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.249142,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.228511,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O09",
+      "query": "Two astronauts toast each other with clear cups while both appear in the same frame",
+      "pool": "orbit",
+      "answer_exists": false,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.55735,
+          "match_grade": 2,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                10.5,
+                15.9
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.54342,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.488208,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                15
+              ],
+              "tiou": 0.3333,
+              "fraction_of_marked_event": 0.3333
+            }
+          ]
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.455515,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                15
+              ],
+              "tiou": 0.6667,
+              "fraction_of_marked_event": 0.6667
+            }
+          ]
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.394755,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.34089,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.292237,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.257672,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.235893,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.232683,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    },
+    {
+      "id": "O10",
+      "query": "Pettit opens and drinks from a brown sealed foil pouch on camera",
+      "pool": "orbit",
+      "answer_exists": false,
+      "channel": "visual",
+      "rankings": [
+        {
+          "id": "take_38_1",
+          "source": "take_38",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.4685,
+          "match_grade": 2,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                10.5,
+                15.9
+              ],
+              "tiou": 0.9,
+              "fraction_of_marked_event": 1.0
+            }
+          ]
+        },
+        {
+          "id": "take_61_0",
+          "source": "take_61",
+          "start": 0,
+          "end": 10,
+          "score": 0.409614,
+          "match_grade": 2,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                0,
+                11
+              ],
+              "tiou": 0.9091,
+              "fraction_of_marked_event": 0.9091
+            }
+          ]
+        },
+        {
+          "id": "take_61_1",
+          "source": "take_61",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.399123,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_38_0",
+          "source": "take_38",
+          "start": 0,
+          "end": 10,
+          "score": 0.384933,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_0",
+          "source": "take_14",
+          "start": 0,
+          "end": 10,
+          "score": 0.343444,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_82_1",
+          "source": "take_82",
+          "start": 10,
+          "end": 15.0,
+          "score": 0.34227,
+          "match_grade": 1,
+          "best_tiou": 0,
+          "matching_intervals": [
+            {
+              "truth": [
+                5,
+                14.9
+              ],
+              "tiou": 0.49,
+              "fraction_of_marked_event": 0.4949
+            }
+          ]
+        },
+        {
+          "id": "take_82_0",
+          "source": "take_82",
+          "start": 0,
+          "end": 10,
+          "score": 0.305783,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_14_1",
+          "source": "take_14",
+          "start": 10,
+          "end": 16.0,
+          "score": 0.297872,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_1",
+          "source": "take_46",
+          "start": 10,
+          "end": 13.0,
+          "score": 0.166699,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        },
+        {
+          "id": "take_46_0",
+          "source": "take_46",
+          "start": 0,
+          "end": 10,
+          "score": 0.163695,
+          "match_grade": 0,
+          "best_tiou": 0,
+          "matching_intervals": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "upstream_version": "c9e945215586f45c12a61c1951ee9a8e9c43a027",
+  "media_input_count": 5,
+  "split_count": 11,
+  "caption_count": 11,
+  "timeline_clip_count": 5,
+  "render_duration_sec": 33.366984,
+  "duration_target_met": false,
+  "editorial_review": "原声复核发现，开场取自讲乐高装置的另一条视频，结尾用的是原片开始时的自我介绍。画面主题选对了，讲话顺序仍不连贯。 成片时长未达到实验设定的 35–55 秒。",
+  "output_has_original_audio_stream": true,
+  "native_calls": [
+    "storyline.load_media args={'mode': 'auto'}",
+    "storyline.split_shots args={'mode': 'auto'}",
+    "storyline.understand_clips args={'mode': 'auto'}",
+    "storyline.read_node_history args={'query_artifact_id': 'understand_clips_1795687850.0540428'}",
+    "storyline.filter_clips args={'mode': 'auto', 'user_request': 'Select clips showing an astronaut in the International Space Station (ISS) performing demonstrations and explanations. Exclude ground-based laboratory footage. Focus on first-person vlog style content with the astronaut speaking to camera or demonstrating actions in microgravity environment.'}",
+    "storyline.read_node_history args={'query_artifact_id': 'filter_clips_1795688559.203703'}",
+    "storyline.group_clips args={'mode': 'auto', 'user_request': 'Arrange the selected ISS astronaut clips (clip_0001, clip_0002, clip_0003, clip_0010, clip_0011) in a logical narrative sequence for a first-person vlog. The story should flow naturally: start with an introduction/greeting, move to demonstrations of microgravity activities (like drinking from the cup), and end with closing remarks or summary. Maintain natural speech continuity where possible.'}",
+    "storyline.read_node_history args={'query_artifact_id': 'group_clips_1795688707.161779'}",
+    "storyline.plan_timeline_pro args={'mode': 'auto', 'is_speech_rough_cut': True, 'use_beats': False}",
+    "storyline.plan_timeline_pro args={'mode': 'auto'}",
+    ".default_editing_workflow_skill args={'arguments': 'Create a coherent first-person ISS astronaut vlog from the grouped clips: group_0001 (intro), group_0002 (microgravity drinking demo), group_0003 (conclusion). Maintain original sync audio at full volume. No subtitles, no background music, no generated transitions. Target duration 35-55 seconds.'}",
+    "storyline.read_node_history args={'query_artifact_id': 'group_clips_1795688707.161779'}",
+    "storyline.plan_timeline_pro args={'mode': 'default'}",
+    "storyline.plan_timeline_pro args={'mode': 'auto', 'is_speech_rough_cut': False, 'is_ai_transition': False}",
+    "storyline.render_video args={'mode': 'auto', 'include_video_audio': True, 'video_volume_scale': 1}"
+  ],
+  "model_setup": {
+    "first_attempt": "Qwen3-VL 2B 的 4096 token 上限无法处理多帧原生采样，筛选返回 0。",
+    "retry": "同一视觉权重改用 12288 token 上下文。保留 native CLI、工具和节点提示词。",
+    "models": [
+      "qwen3.5:9b",
+      "qwen3-vl:2b-instruct",
+      "TransNetV2"
+    ],
+    "timeline_resume": "原生拦截器还会索引未配置的可选生成前置工具。复用 Agent 已生成的分组，在续跑适配中只保留当前任务所需的前置节点。时间线和渲染仍用原生节点。"
+  },
+  "decode_complete": true
+}

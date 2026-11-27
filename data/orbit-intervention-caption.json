@@ -1,0 +1,52 @@
+{
+  "model": "qwen3.5:9b",
+  "arm": "caption",
+  "seconds": 24.967,
+  "plan": {
+    "ordered_clip_ids": [
+      "clip_0011",
+      "clip_0003",
+      "clip_0002",
+      "clip_0010"
+    ],
+    "explanation": "The selected clips form a coherent 35-55 second first-person Vlog about drinking in microgravity. It starts with clip_0011 (8.4s) as an introduction where the astronaut introduces themselves and the setting. Next, clip_0003 (2.3s) serves as a brief transition or explanation at the workstation. The core demonstration is clip_0002 (7.6s), showing the specific act of drinking from a cup in zero gravity. Finally, clip_0010 (8.4s) provides a natural conclusion with the astronaut gesturing and speaking to wrap up the segment. Clips 0001, 0004-0009 are excluded as they either show redundant actions, unrelated Lego assembly, or abstract scientific experiments that break the narrative flow."
+  },
+  "timeline": [
+    {
+      "id": "clip_0011",
+      "source": "take_82.mp4",
+      "start": 8.4,
+      "end": 15.067,
+      "duration": 6.667,
+      "caption": "在国际空间站的狭小舱室中，一名身穿蓝色Polo衫的宇航员正面向镜头，身体微微前倾，双手自然下垂。背景中可见各种设备和管线，舱壁上贴有标签，整体环境显得紧凑而专业。画面采用中景拍摄，构图稳定，主体突出，背景细节丰富，光线均匀，呈现出一种真实、专业的Vlog风格。",
+      "speech": "We're going to look at how crew in orbit can drink beverages out of an open container not unlike what"
+    },
+    {
+      "id": "clip_0003",
+      "source": "take_14.mp4",
+      "start": 0.0,
+      "end": 2.267,
+      "duration": 2.267,
+      "caption": "在国际空间站的舱内，一名身穿蓝色制服的宇航员正坐在工作台前，面对镜头。他周围布满了各种电子设备和线路，背景中有一台笔记本电脑，屏幕上显示着世界地图。宇航员在进行讲解，他的手部动作和面部表情表明他正在与观众交流。画面整体构图居中，视角稳定，但最后一帧出现了明显的运动模糊，表明镜头可能在快速移动或对焦不稳。",
+      "speech": "electricity. And look what I made. I made this little Lego structure and I've got a big"
+    },
+    {
+      "id": "clip_0002",
+      "source": "take_38.mp4",
+      "start": 8.4,
+      "end": 16.033,
+      "duration": 7.633,
+      "caption": "在国际空间站内，一名宇航员手持一个装有橙色液体的玻璃杯，正在演示如何在失重环境下饮用。他穿着蓝色Polo衫，背景是空间站的蓝色设备和金属结构。画面中，宇航员的动作从手持杯子到饮用液体，整个过程在微重力环境中进行，背景中可见空间站的设备和管线，整体环境真实且具有科技感。",
+      "speech": "And it's just floating there with the water in it and it's behaving like it should with the meniscus crawling up near the lip. And now I'm able to drink it."
+    },
+    {
+      "id": "clip_0010",
+      "source": "take_82.mp4",
+      "start": 0.0,
+      "end": 8.4,
+      "duration": 8.4,
+      "caption": "在国际空间站内，一名身穿蓝色Polo衫的宇航员在舱内进行演示。他站在一个蓝色的设备前，背景是各种仪器和管线。画面中，宇航员在不同时间点进行不同的动作，包括挥手、说话和做出手势。整个场景在微重力环境下，画面清晰，构图稳定，主体突出。",
+      "speech": "I'm Don Pettit. I'm on the International Space Station. We're going to look at how crew in orbit can drink beverages out of an open container not unlike what"
+    }
+  ]
+}

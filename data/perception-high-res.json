@@ -1,0 +1,27 @@
+{
+  "response": "C. Three boxes disappear one at a time from right to left",
+  "seconds": 12.928,
+  "prompt_eval_tokens": 1167,
+  "generated_tokens": 14,
+  "event": "P11",
+  "source": "tree",
+  "arm": "high_resolution_same_frames",
+  "frames": [
+    38.1,
+    39.1,
+    40.1,
+    41.1,
+    42.1
+  ],
+  "predicted": "C",
+  "answer": "A",
+  "event_type": "graphics",
+  "correct": false,
+  "model": "qwen3-vl:2b-storyline-local",
+  "prompt": "Read the ordered, time-stamped frames left-to-right and top-to-bottom. Answer from visible evidence. If the frames do not support a choice, use X. Reply with one choice letter followed by one brief observation. Do not guess.\nWhat happens to the small central boxes on the large dark-green graphic?\nA. They appear in sequence, growing from zero or one to three\nB. There is a single fixed blank box throughout\nC. Three boxes disappear one at a time from right to left\nD. The graphic immediately cuts to an overhead drone shot",
+  "source_cell_width": 464,
+  "source_cell_height": 264,
+  "scouting": null,
+  "calls": 1,
+  "total_latency_sec": 12.928
+}

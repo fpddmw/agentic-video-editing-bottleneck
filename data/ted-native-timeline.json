@@ -1,0 +1,47 @@
+[
+  {
+    "source_start": 194.0,
+    "source_end": 203.0,
+    "playback_start": 0.0,
+    "playback_end": 9.0,
+    "crop": "Source 4:3 frame scaled to 1920x1440, center-cropped vertically to 1920x1080.",
+    "audio": "Source stereo; 70 Hz high-pass, 14 kHz low-pass, final -16 LUFS normalization.",
+    "captions": "Burned-in English, phrase-timed, white bold Arial on translucent black box."
+  },
+  {
+    "source_start": 524.02,
+    "source_end": 536.32,
+    "playback_start": 9.0,
+    "playback_end": 21.3,
+    "crop": "Source 4:3 frame scaled to 1920x1440, center-cropped vertically to 1920x1080.",
+    "audio": "Source stereo; continuous hard editorial cut.",
+    "captions": "Burned-in English, phrase-timed."
+  },
+  {
+    "source_start": 546.4,
+    "source_end": 563.62,
+    "playback_start": 21.3,
+    "playback_end": 38.52,
+    "crop": "Source 4:3 frame scaled to 1920x1440, center-cropped vertically to 1920x1080.",
+    "audio": "Source stereo; audience response retained.",
+    "captions": "Burned-in English, phrase-timed."
+  },
+  {
+    "source_start": 343.0,
+    "source_end": 378.0,
+    "playback_start": 38.52,
+    "playback_end": 73.52,
+    "crop": "Source 4:3 frame scaled to 1920x1440, center-cropped vertically to 1920x1080.",
+    "audio": "Source stereo; audience/room tone retained.",
+    "captions": "Burned-in English, phrase-timed."
+  },
+  {
+    "source_start": null,
+    "source_end": null,
+    "playback_start": 73.52,
+    "playback_end": 75.0,
+    "crop": "TED-red 1920x1080 title card.",
+    "audio": "Silence.",
+    "captions": "No dialogue; identifying title treatment only."
+  }
+]

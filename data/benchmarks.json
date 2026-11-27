@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/PhiloLabs/agentic-vbench",
+  "commit": "b2764ed4b2a4b5a1737026b63887b50bba62f793",
+  "ted": {
+    "bytes": 94667236,
+    "sha256": "fdd9a6917e31de1d994b63153b7309f607319b65a76503b6b0d378bfd9cc91e5",
+    "media_url": "https://huggingface.co/datasets/ameddserM/agentic_vbench_video_repurpose/resolve/main/materials/ted.mp4",
+    "publisher_url": "https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity"
+  },
+  "skateboarding": {
+    "bytes": 1353095259,
+    "sha256": "b90c89969133021b692fcb0e63e1e71d637b5440ee08492fcf97ea42b54a9e60",
+    "media_url": "https://huggingface.co/datasets/ameddserM/agentic_vbench_video_repurpose/resolve/main/materials/skateboarding.mp4"
+  },
+  "grading": "Local playback plus file checks",
+  "vivid_commit": "d0dcc42a085ec2452fc3f40894fa0d5f0d5b601f",
+  "vivid_repository": "https://github.com/yuwenhan07/VIVID"
+}

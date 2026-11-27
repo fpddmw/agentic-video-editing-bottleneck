@@ -1,0 +1,86 @@
+[
+  {
+    "sentence": "The Nancy Grace Roman Space Telescope comes together in a clean room.",
+    "output": [
+      0.0,
+      4.064
+    ],
+    "retrieved_segment": "propulsion_4",
+    "selected_source_window": [
+      42.0,
+      46.064
+    ],
+    "assessment": "部分对应",
+    "visual_evidence": "洁净室环境与旁白相符，画面主要是工程师受访近景，组装动作很弱。"
+  },
+  {
+    "sentence": "Technicians work around the large silver spacecraft and its hardware.",
+    "output": [
+      4.064,
+      7.884
+    ],
+    "retrieved_segment": "assembly_1",
+    "selected_source_window": [
+      13.0,
+      16.82
+    ],
+    "assessment": "未通过",
+    "visual_evidence": "4.083–6.208 秒连续黑场，落在第 2 句的配画窗。"
+  },
+  {
+    "sentence": "The propulsion hardware is moved through the facility.",
+    "output": [
+      7.884,
+      10.682
+    ],
+    "retrieved_segment": "hardware_6",
+    "selected_source_window": [
+      63.0,
+      65.798
+    ],
+    "assessment": "部分对应",
+    "visual_evidence": "白色包覆设备在厂门处运移。仅凭画面不能确认组件身份为推进系统。"
+  },
+  {
+    "sentence": "Each heavy component needs a carefully controlled lift.",
+    "output": [
+      10.682,
+      13.826
+    ],
+    "retrieved_segment": "propulsion_2",
+    "selected_source_window": [
+      23.0,
+      26.144
+    ],
+    "assessment": "对应",
+    "visual_evidence": "吊具和作业人员同框，且可见组件处于吊装状态。"
+  },
+  {
+    "sentence": "The assembly time lapse shows how the spacecraft pieces come together.",
+    "output": [
+      13.826,
+      17.795
+    ],
+    "retrieved_segment": "hardware_3",
+    "selected_source_window": [
+      30.0,
+      33.969
+    ],
+    "assessment": "未通过",
+    "visual_evidence": "输出对应区间是近距离硬件与厂房镜头，素材来自 hardware，未见装配延时。"
+  },
+  {
+    "sentence": "The integrated spacecraft brings all that separate work into one structure.",
+    "output": [
+      17.795,
+      21.892
+    ],
+    "retrieved_segment": "assembly_3",
+    "selected_source_window": [
+      30.0,
+      34.097
+    ],
+    "assessment": "部分对应",
+    "visual_evidence": "银色构件近景延续硬件主题，局部构图无法直接展示整机整合。"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "model": "qwen3.5:9b",
+  "arm": "caption-asr",
+  "seconds": 39.534,
+  "plan": {
+    "ordered_clip_ids": [
+      "clip_0010",
+      "clip_0011",
+      "clip_0006",
+      "clip_0007",
+      "clip_0001"
+    ],
+    "explanation": "This vlog focuses on the theme of 'Drinking in Microgravity'. It begins with clip_0010 and clip_0011 for a coherent introduction where Don Pettit introduces himself and the topic. It transitions to clip_0006 and clip_0007 to demonstrate the standard method (sucking from bags) versus the capillary force method, providing necessary context. Finally, it concludes with clip_0001, showing the successful demonstration of drinking from an open cup using surface tension, which serves as a natural ending to the experiment."
+  },
+  "timeline": [
+    {
+      "id": "clip_0010",
+      "source": "take_82.mp4",
+      "start": 0.0,
+      "end": 8.4,
+      "duration": 8.4,
+      "caption": "在国际空间站内，一名身穿蓝色Polo衫的宇航员在舱内进行演示。他站在一个蓝色的设备前，背景是各种仪器和管线。画面中，宇航员在不同时间点进行不同的动作，包括挥手、说话和做出手势。整个场景在微重力环境下，画面清晰，构图稳定，主体突出。",
+      "speech": "I'm Don Pettit. I'm on the International Space Station. We're going to look at how crew in orbit can drink beverages out of an open container not unlike what"
+    },
+    {
+      "id": "clip_0011",
+      "source": "take_82.mp4",
+      "start": 8.4,
+      "end": 15.067,
+      "duration": 6.667,
+      "caption": "在国际空间站的狭小舱室中，一名身穿蓝色Polo衫的宇航员正面向镜头，身体微微前倾，双手自然下垂。背景中可见各种设备和管线，舱壁上贴有标签，整体环境显得紧凑而专业。画面采用中景拍摄，构图稳定，主体突出，背景细节丰富，光线均匀，呈现出一种真实、专业的Vlog风格。",
+      "speech": "We're going to look at how crew in orbit can drink beverages out of an open container not unlike what"
+    },
+    {
+      "id": "clip_0006",
+      "source": "take_61.mp4",
+      "start": 0.0,
+      "end": 8.4,
+      "duration": 8.4,
+      "caption": "在白色背景上，一只手正操作一个透明的圆柱形装置，装置上带有黄色的胶带，一根透明的管子插入其中。随着视频的进行，管子内的液体逐渐填充，装置内部的液体量在增加，液体在管子中流动，最终液体填充了整个装置。整个画面聚焦于装置和手的动作，背景简洁，没有多余的元素。",
+      "speech": "We drink all our fluids from bags."
+    },
+    {
+      "id": "clip_0007",
+      "source": "take_61.mp4",
+      "start": 8.4,
+      "end": 16.067,
+      "duration": 7.667,
+      "caption": "视频片段展示了一个透明容器，内含深色液体，容器被固定在白色背景上。画面中，一只手握着一根细长的管子，正在对容器进行操作。整个场景在明亮的灯光下，呈现出清晰的视觉效果。",
+      "speech": "We drink all our fluids from bags. We suck them out of bags with a straw. But this container uses capillary force and container shape."
+    },
+    {
+      "id": "clip_0001",
+      "source": "take_38.mp4",
+      "start": 0.0,
+      "end": 8.4,
+      "duration": 8.4,
+      "caption": "在国际空间站的舱内，一位身穿蓝色Polo衫的宇航员正在展示一个透明的玻璃杯，杯中装有黄色液体。他先是用双手托着杯子，随后将杯子举到嘴边，似乎准备饮用。背景中可见蓝色的设备和各种仪器，环境显得紧凑而专业。",
+      "speech": "And it's just floating there with the water in it and it's behaving like it should with the meniscus crawling up near the lip. And now I'm able to drink it."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "propulsion": {
+    "duration": 200.408,
+    "streams": [
+      {
+        "codec_type": "audio"
+      },
+      {
+        "codec_type": "video",
+        "width": 320,
+        "height": 180
+      }
+    ],
+    "pool": "roman"
+  },
+  "hardware": {
+    "duration": 109.912,
+    "streams": [
+      {
+        "codec_type": "audio"
+      },
+      {
+        "codec_type": "video",
+        "width": 320,
+        "height": 180
+      }
+    ],
+    "pool": "roman"
+  },
+  "assembly": {
+    "duration": 104.408,
+    "streams": [
+      {
+        "codec_type": "audio"
+      },
+      {
+        "codec_type": "video",
+        "width": 320,
+        "height": 180
+      }
+    ],
+    "pool": "roman"
+  },
+  "take_14": {
+    "duration": 16.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "codec_type": "audio"
+      }
+    ],
+    "pool": "orbit"
+  },
+  "take_38": {
+    "duration": 16.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "codec_type": "audio"
+      }
+    ],
+    "pool": "orbit"
+  },
+  "take_46": {
+    "duration": 13.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "pool": "orbit"
+  },
+  "take_61": {
+    "duration": 16.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "codec_type": "audio"
+      }
+    ],
+    "pool": "orbit"
+  },
+  "take_82": {
+    "duration": 15.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "codec_type": "audio"
+      }
+    ],
+    "pool": "orbit"
+  },
+  "tree": {
+    "duration": 78.0,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 768,
+        "height": 432
+      },
+      {
+        "codec_type": "audio"
+      },
+      {
+        "codec_type": "data"
+      }
+    ],
+    "pool": "tree"
+  }
+}

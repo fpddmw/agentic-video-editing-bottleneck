@@ -1,0 +1,24 @@
+{
+  "dimension": [
+    1920,
+    1080
+  ],
+  "expected_dimension": [
+    1920,
+    1080
+  ],
+  "duration": 75.0,
+  "codec": "h264",
+  "fps": "30/1",
+  "decodes": true,
+  "audio_codec": "aac",
+  "black_ranges": [
+    {
+      "start": 73.7,
+      "end": 74.966667,
+      "seconds": 1.266667
+    }
+  ],
+  "timeline_present": true,
+  "vivid_tool_call_count": 11
+}

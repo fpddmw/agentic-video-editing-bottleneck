@@ -1,0 +1,269 @@
+[
+  {
+    "id": "P01",
+    "source": "assembly",
+    "window": [
+      17,
+      25
+    ],
+    "event": [
+      19,
+      24
+    ],
+    "type": "motion",
+    "question": "What changes in the cleanroom during these frames?",
+    "options": [
+      "Workers and equipment shift rapidly around the instrument",
+      "The instrument is already orbiting in space",
+      "An engineer gives a static interview",
+      "The camera stays on a title card"
+    ],
+    "gold": 0,
+    "evidence": "At 20 and 25 seconds the wide setup stays similar, with workers and carts changing positions."
+  },
+  {
+    "id": "P02",
+    "source": "assembly",
+    "window": [
+      57,
+      66
+    ],
+    "event": [
+      59,
+      65
+    ],
+    "type": "motion",
+    "question": "In the overhead view, which action progresses?",
+    "options": [
+      "A silver instrument is transported on a red support",
+      "A person drinks from a cup",
+      "A dark cover is folded by hand",
+      "A blue sign is drawn over a tree"
+    ],
+    "gold": 0,
+    "evidence": "The overhead cleanroom view shows the shiny instrument and changing red-support position."
+  },
+  {
+    "id": "P03",
+    "source": "propulsion",
+    "window": [
+      18,
+      27
+    ],
+    "event": [
+      19,
+      26
+    ],
+    "type": "motion",
+    "question": "What is the large object doing in this cleanroom sequence?",
+    "options": [
+      "It is suspended from a lift while workers look on",
+      "It is in flight against stars",
+      "It is being unpacked from a box on the floor",
+      "It appears only on an information card"
+    ],
+    "gold": 0,
+    "evidence": "Wide views at 20 and 25 show a suspended assembly with people seen from behind."
+  },
+  {
+    "id": "P04",
+    "source": "take_38",
+    "window": [
+      9,
+      16
+    ],
+    "event": [
+      10.5,
+      15.9
+    ],
+    "type": "motion",
+    "question": "What does the astronaut do after holding the transparent object out?",
+    "options": [
+      "Raises its lip to his mouth and takes a drink",
+      "Sends it out of frame and replaces it with a bag",
+      "Crushes it and shows the broken parts",
+      "Puts it down and walks away"
+    ],
+    "gold": 0,
+    "evidence": "At 11–13 seconds cup travels from hand level to mouth, where he tips it."
+  },
+  {
+    "id": "P05",
+    "source": "take_61",
+    "window": [
+      1,
+      8
+    ],
+    "event": [
+      2.5,
+      7.7
+    ],
+    "type": "operation",
+    "question": "What happens when the hand moves a small tube toward the container?",
+    "options": [
+      "Fluid enters or gathers visibly inside a clear container",
+      "The tube drains a metal bowl",
+      "The container breaks apart",
+      "The frame cuts to an external view of the station"
+    ],
+    "gold": 0,
+    "evidence": "At 3 seconds a drop is visible on the tube, followed by a much larger liquid surface inside the transparent container."
+  },
+  {
+    "id": "P06",
+    "source": "take_61",
+    "window": [
+      8,
+      14
+    ],
+    "event": [
+      10,
+      12.8
+    ],
+    "type": "operation",
+    "question": "What does the hand do with the tube near the end?",
+    "options": [
+      "Pulls the tube to the right and out, leaving the container visible",
+      "Bends the container in half",
+      "Pushes the tube in until it disappears",
+      "Pulls the whole cup out to the right"
+    ],
+    "gold": 0,
+    "evidence": "Frames at 11–13 seconds show the tube moving right; the cup remains in place."
+  },
+  {
+    "id": "P07",
+    "source": "take_14",
+    "window": [
+      4,
+      11
+    ],
+    "event": [
+      5,
+      10
+    ],
+    "type": "operation",
+    "question": "What is being manipulated on the blue work surface?",
+    "options": [
+      "A wheel or pulley in a small LEGO-and-strip mechanism",
+      "A transparent drinking cup",
+      "A white circuit board with soldering iron",
+      "A large silver aerospace assembly"
+    ],
+    "gold": 0,
+    "evidence": "Hands hold a small stacked-parts mechanism, rotate it, and work with the pulley/strip."
+  },
+  {
+    "id": "P08",
+    "source": "take_82",
+    "window": [
+      0,
+      6
+    ],
+    "event": [
+      0,
+      5
+    ],
+    "type": "dialogue",
+    "speech": "I'm Don Pettit. I'm on the International Space Station.",
+    "question": "How does the on-screen evidence relate to the fixed line?",
+    "options": [
+      "The person is directly addressing the camera in the station",
+      "The person has already started consuming a drink",
+      "The picture is a hands-only cutaway",
+      "The picture is an animation of a circulating liquid"
+    ],
+    "gold": 0,
+    "evidence": "The visible speaker faces camera and the existing source ASR records name and location in these seconds."
+  },
+  {
+    "id": "P09",
+    "source": "take_61",
+    "window": [
+      4,
+      11
+    ],
+    "event": [
+      4,
+      10.8
+    ],
+    "type": "dialogue",
+    "speech": "We drink all our fluids from bags. We suck them out of bags with a straw.",
+    "question": "What is actually visible while this line is spoken?",
+    "options": [
+      "Hands, a small tube and a clear container in close-up",
+      "The astronaut sipping from a bag on camera",
+      "A telescope in the cleanroom",
+      "A hand sketching a drawing of a bag"
+    ],
+    "gold": 0,
+    "evidence": "The pictured object is the clear demonstration cup. The bags are the subject of the spoken comparison."
+  },
+  {
+    "id": "P10",
+    "source": "take_38",
+    "window": [
+      10,
+      16
+    ],
+    "event": [
+      11,
+      15.9
+    ],
+    "type": "dialogue",
+    "speech": "And now I'm able to drink it.",
+    "question": "What does the picture show during this spoken demonstration?",
+    "options": [
+      "Pettit brings the cup to his lips and drinks",
+      "Pettit starts his name-and-location introduction",
+      "An astronaut operates a LEGO mechanism",
+      "A cup is seen alone against a white backdrop"
+    ],
+    "gold": 0,
+    "evidence": "On-camera demonstration and drinking in the same source excerpt."
+  },
+  {
+    "id": "P11",
+    "source": "tree",
+    "window": [
+      37.6,
+      42.6
+    ],
+    "event": [
+      38,
+      41.7
+    ],
+    "type": "graphics",
+    "question": "What happens to the small central boxes on the large dark-green graphic?",
+    "options": [
+      "They appear in sequence, growing from zero or one to three",
+      "Three boxes disappear one at a time from right to left",
+      "There is a single fixed blank box throughout",
+      "The graphic immediately cuts to an overhead drone shot"
+    ],
+    "gold": 0,
+    "evidence": "The card is mostly empty near 38 seconds and has three visible boxes around 39–41 seconds."
+  },
+  {
+    "id": "P12",
+    "source": "tree",
+    "window": [
+      25,
+      31
+    ],
+    "event": [
+      26,
+      29.5
+    ],
+    "type": "graphics",
+    "question": "What graphic action precedes the cut into a dark underground cross-section?",
+    "options": [
+      "A line traces out a circle around the illustrated root zone",
+      "The roots are highlighted by a flashing red rectangle",
+      "A pie chart grows from the upper edge",
+      "The main graphic counts down from ten to zero"
+    ],
+    "gold": 0,
+    "evidence": "An arc grows around the roots between 26 and 28 seconds before the cross-section."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "source_start_sec": 184.4,
+    "source_end_sec": 203.0,
+    "playback_start_sec": 0.0,
+    "playback_end_sec": 18.6,
+    "crop": "960x540 at x=0,y=60; upscale to 1920x1080",
+    "audio": "original source audio; 30 ms boundary fades; final loudness normalization to -16 LUFS, -1.5 dBTP",
+    "captions": "burned-in English ASS, bold white, translucent black box, bottom-center"
+  },
+  {
+    "source_start_sec": 338.0,
+    "source_end_sec": 393.1,
+    "playback_start_sec": 18.6,
+    "playback_end_sec": 73.7,
+    "crop": "960x540 at x=0,y=60; upscale to 1920x1080",
+    "audio": "original source audio and audience response; 30 ms boundary fades; final loudness normalization to -16 LUFS, -1.5 dBTP",
+    "captions": "burned-in English ASS, bold white, translucent black box, bottom-center"
+  },
+  {
+    "source_start_sec": null,
+    "source_end_sec": null,
+    "playback_start_sec": 73.7,
+    "playback_end_sec": 75.0,
+    "crop": null,
+    "audio": "silence",
+    "captions": null
+  }
+]

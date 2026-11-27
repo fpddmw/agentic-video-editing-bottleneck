@@ -1,0 +1,26 @@
+[
+  {
+    "clip": "propulsion",
+    "sha256": "216444e05c5f36095b5d7679791bd5593fb68bab7a90b7012df9a7467d3e935d",
+    "duration_seconds": 200.2,
+    "media_file_url": "https://images-assets.nasa.gov/video/Moving_Roman_-_Propulsion4k/Moving_Roman_-_Propulsion4k~mobile.mp4",
+    "source_page": "https://images.nasa.gov/details/Moving_Roman_-_Propulsion4k",
+    "credit": "NASA Goddard Space Flight Center / Scott Wiessinger"
+  },
+  {
+    "clip": "hardware",
+    "sha256": "ce34477c0bdc047c5f806c8f97dff89d87fc63e9c1ed5b09067d9fe9a40e5967",
+    "duration_seconds": 109.667,
+    "media_file_url": "https://images-assets.nasa.gov/video/NASAsRomanSpaceTelescopeHardwareHighlightsSpring2024_1080/NASAsRomanSpaceTelescopeHardwareHighlightsSpring2024_1080~mobile.mp4",
+    "source_page": "https://images.nasa.gov/details/NASAsRomanSpaceTelescopeHardwareHighlightsSpring2024_1080",
+    "credit": "NASA Goddard Space Flight Center / Scott Wiessinger"
+  },
+  {
+    "clip": "assembly",
+    "sha256": "519f1c0a9f28e3a63b47370309d2f3c6583e5f22f97ecdc6ee03959f4fb430fa",
+    "duration_seconds": 104.2,
+    "media_file_url": "https://images-assets.nasa.gov/video/RomansSpacecraftIntegratedPayloadAssemblyTimelapse_1080/RomansSpacecraftIntegratedPayloadAssemblyTimelapse_1080~mobile.mp4",
+    "source_page": "https://images.nasa.gov/details/RomansSpacecraftIntegratedPayloadAssemblyTimelapse_1080",
+    "credit": "NASA Goddard Space Flight Center / Scott Wiessinger"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "edit": {
+    "shot": "E1S01",
+    "field": "voiceover_text",
+    "before": "从一颗生豆开始。",
+    "after": "从烘焙过的咖啡豆开始。"
+  },
+  "changed_script_fields": [
+    [
+      "E1S01",
+      "voiceover_text"
+    ]
+  ],
+  "changed_draft_subtitle_cues": 1,
+  "identical_generated_media_files": 8,
+  "native_tools": [
+    "get_episode_script",
+    "patch_episode_script",
+    "read_timeline",
+    "render_final_cut",
+    "export_jianying_draft"
+  ]
+}

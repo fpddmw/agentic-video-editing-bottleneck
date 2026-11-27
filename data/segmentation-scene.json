@@ -1,0 +1,1139 @@
+{
+  "candidate_count": {
+    "fixed10": 61,
+    "overlap10x5": 118,
+    "scene": 104
+  },
+  "shot_detector_config": {
+    "fps": 8,
+    "threshold": 0.28,
+    "back_end": "FFmpeg frame difference"
+  },
+  "events": [
+    {
+      "id": "P01",
+      "source": "assembly",
+      "event": [
+        19,
+        24
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.8,
+          "best_single_tiou": 0.3636,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3704,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "source": "assembly",
+      "event": [
+        59,
+        65
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.8333,
+          "best_single_tiou": 0.4545,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6154,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "source": "propulsion",
+      "event": [
+        19,
+        26
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.8571,
+          "best_single_tiou": 0.5455,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.8571,
+          "best_single_tiou": 0.5455,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.875,
+          "best_single_tiou": 0.5632,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "source": "take_38",
+      "event": [
+        10.5,
+        15.9
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.9,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.9,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3375,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "source": "take_61",
+      "event": [
+        2.5,
+        7.7
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.52,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.52,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.325,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "source": "take_61",
+      "event": [
+        10,
+        12.8
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.4667,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.4667,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.175,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "source": "take_14",
+      "event": [
+        5,
+        10
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3125,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "source": "take_82",
+      "event": [
+        0,
+        5
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3333,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "source": "take_61",
+      "event": [
+        4,
+        10.8
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.8824,
+          "best_single_tiou": 0.5556,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.8824,
+          "best_single_tiou": 0.5556,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.425,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "source": "take_38",
+      "event": [
+        11,
+        15.9
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.8167,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.8167,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3063,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "source": "tree",
+      "event": [
+        38,
+        41.7
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5405,
+          "best_single_tiou": 0.1709,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.37,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6167,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "source": "tree",
+      "event": [
+        26,
+        29.5
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.35,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.35,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.2887,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R01-1",
+      "source": "assembly",
+      "event": [
+        18,
+        27
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.7778,
+          "best_single_tiou": 0.5833,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.7778,
+          "best_single_tiou": 0.5833,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R01-2",
+      "source": "assembly",
+      "event": [
+        42,
+        59
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5294,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.5882,
+          "best_single_tiou": 0.5882,
+          "best_neighbor_merge_coverage": 0.8235
+        },
+        "scene": {
+          "best_single_coverage": 0.5074,
+          "best_single_tiou": 0.5074,
+          "best_neighbor_merge_coverage": 0.9191
+        }
+      }
+    },
+    {
+      "id": "R01-3",
+      "source": "assembly",
+      "event": [
+        59,
+        68
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.8889,
+          "best_single_tiou": 0.7273,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.8889,
+          "best_single_tiou": 0.7273,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.9306,
+          "best_single_tiou": 0.8072,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R01-4",
+      "source": "assembly",
+      "event": [
+        69,
+        97
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.3571,
+          "best_single_tiou": 0.3571,
+          "best_neighbor_merge_coverage": 0.7143
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.3571,
+          "best_single_tiou": 0.3571,
+          "best_neighbor_merge_coverage": 0.5357
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.7561,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R02-1",
+      "source": "hardware",
+      "event": [
+        80,
+        88
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.8,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.8,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.4219,
+          "best_single_tiou": 0.3913,
+          "best_neighbor_merge_coverage": 0.6719
+        }
+      }
+    },
+    {
+      "id": "R02-2",
+      "source": "propulsion",
+      "event": [
+        44,
+        56
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5,
+          "best_single_tiou": 0.375,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.8333,
+          "best_single_tiou": 0.8333,
+          "best_neighbor_merge_coverage": 0.9167
+        },
+        "scene": {
+          "best_single_coverage": 0.3438,
+          "best_single_tiou": 0.3438,
+          "best_neighbor_merge_coverage": 0.6458
+        }
+      }
+    },
+    {
+      "id": "R02-3",
+      "source": "propulsion",
+      "event": [
+        63,
+        81
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5556,
+          "best_single_tiou": 0.5556,
+          "best_neighbor_merge_coverage": 0.9444
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.5556,
+          "best_single_tiou": 0.5556,
+          "best_neighbor_merge_coverage": 0.8333
+        },
+        "scene": {
+          "best_single_coverage": 0.2917,
+          "best_single_tiou": 0.253,
+          "best_neighbor_merge_coverage": 0.5208
+        }
+      }
+    },
+    {
+      "id": "R02-4",
+      "source": "propulsion",
+      "event": [
+        116,
+        123
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5714,
+          "best_single_tiou": 0.3077,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.7,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.5,
+          "best_single_tiou": 0.4912,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R02-5",
+      "source": "propulsion",
+      "event": [
+        135,
+        150
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.6667,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.6667,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.3333,
+          "best_single_tiou": 0.3333,
+          "best_neighbor_merge_coverage": 0.65
+        }
+      }
+    },
+    {
+      "id": "R02-6",
+      "source": "assembly",
+      "event": [
+        44,
+        58
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5714,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.7143,
+          "best_single_tiou": 0.7143,
+          "best_neighbor_merge_coverage": 0.9286
+        },
+        "scene": {
+          "best_single_coverage": 0.6161,
+          "best_single_tiou": 0.6161,
+          "best_neighbor_merge_coverage": 0.9732
+        }
+      }
+    },
+    {
+      "id": "R02-7",
+      "source": "assembly",
+      "event": [
+        61,
+        67
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6154,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R03-1",
+      "source": "propulsion",
+      "event": [
+        18,
+        27
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.7778,
+          "best_single_tiou": 0.5833,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.7778,
+          "best_single_tiou": 0.5833,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.7917,
+          "best_single_tiou": 0.6,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R03-2",
+      "source": "propulsion",
+      "event": [
+        126,
+        137
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.6364,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.8182,
+          "best_single_tiou": 0.75,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.4318,
+          "best_single_tiou": 0.4318,
+          "best_neighbor_merge_coverage": 0.7045
+        }
+      }
+    },
+    {
+      "id": "R03-3",
+      "source": "propulsion",
+      "event": [
+        140,
+        149
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.9,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.9,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.5556,
+          "best_single_tiou": 0.5556,
+          "best_neighbor_merge_coverage": 0.9306
+        }
+      }
+    },
+    {
+      "id": "R03-4",
+      "source": "assembly",
+      "event": [
+        47,
+        59
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.75,
+          "best_single_tiou": 0.6923,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.75,
+          "best_single_tiou": 0.6923,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.7188,
+          "best_single_tiou": 0.7188,
+          "best_neighbor_merge_coverage": 0.8854
+        }
+      }
+    },
+    {
+      "id": "R04-1",
+      "source": "hardware",
+      "event": [
+        61,
+        69
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.8,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.8,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.5,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 0.7656
+        }
+      }
+    },
+    {
+      "id": "R05-1",
+      "source": "hardware",
+      "event": [
+        48,
+        58
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.8,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.8,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.325,
+          "best_single_tiou": 0.325,
+          "best_neighbor_merge_coverage": 0.6
+        }
+      }
+    },
+    {
+      "id": "R06-1",
+      "source": "hardware",
+      "event": [
+        82,
+        89
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.7,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.7,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.2857,
+          "best_single_tiou": 0.2857,
+          "best_neighbor_merge_coverage": 0.5357
+        }
+      }
+    },
+    {
+      "id": "R06-2",
+      "source": "propulsion",
+      "event": [
+        115,
+        123
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.625,
+          "best_single_tiou": 0.3846,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.8,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.4531,
+          "best_single_tiou": 0.4531,
+          "best_neighbor_merge_coverage": 0.8906
+        }
+      }
+    },
+    {
+      "id": "R06-3",
+      "source": "propulsion",
+      "event": [
+        156,
+        171
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.6667,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 0.9333
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.6667,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 0.9333
+        },
+        "scene": {
+          "best_single_coverage": 0.275,
+          "best_single_tiou": 0.275,
+          "best_neighbor_merge_coverage": 0.4333
+        }
+      }
+    },
+    {
+      "id": "R07-1",
+      "source": "propulsion",
+      "event": [
+        87,
+        94
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5714,
+          "best_single_tiou": 0.3077,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.7,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.5,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 0.75
+        }
+      }
+    },
+    {
+      "id": "R07-2",
+      "source": "propulsion",
+      "event": [
+        107,
+        114
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5714,
+          "best_single_tiou": 0.3077,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.7,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.8036,
+          "best_single_tiou": 0.4128,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R07-3",
+      "source": "propulsion",
+      "event": [
+        174,
+        189
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.6,
+          "best_single_tiou": 0.5625,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.6667,
+          "best_single_tiou": 0.6667,
+          "best_neighbor_merge_coverage": 0.9333
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5144,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "R08-1",
+      "source": "hardware",
+      "event": [
+        96,
+        103
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.5714,
+          "best_single_tiou": 0.3077,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.7,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 0.4821,
+          "best_single_tiou": 0.4154,
+          "best_neighbor_merge_coverage": 0.8929
+        }
+      }
+    },
+    {
+      "id": "O01-1",
+      "source": "take_38",
+      "event": [
+        10.5,
+        15.9
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.9,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.9,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3375,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O02-1",
+      "source": "take_61",
+      "event": [
+        2.5,
+        8
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.55,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.55,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3438,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O03-1",
+      "source": "take_61",
+      "event": [
+        10.1,
+        13.2
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5167,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5167,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.1937,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O04-1",
+      "source": "take_14",
+      "event": [
+        3,
+        9
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.375,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O04-2",
+      "source": "take_14",
+      "event": [
+        9,
+        16
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.8571,
+          "best_single_tiou": 0.8571,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.8571,
+          "best_single_tiou": 0.8571,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.4375,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O05-1",
+      "source": "take_82",
+      "event": [
+        0,
+        5
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.5,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.3333,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O06-1",
+      "source": "take_61",
+      "event": [
+        0,
+        11
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.9091,
+          "best_single_tiou": 0.9091,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.9091,
+          "best_single_tiou": 0.9091,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.6875,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O07-1",
+      "source": "take_38",
+      "event": [
+        6,
+        10.1
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.9756,
+          "best_single_tiou": 0.396,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.41,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.2562,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    },
+    {
+      "id": "O08-1",
+      "source": "take_46",
+      "event": [
+        0,
+        12.9
+      ],
+      "results": {
+        "fixed10": {
+          "best_single_coverage": 0.7752,
+          "best_single_tiou": 0.7752,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "overlap10x5": {
+          "best_single_coverage": 0.7752,
+          "best_single_tiou": 0.7752,
+          "best_neighbor_merge_coverage": 1.0
+        },
+        "scene": {
+          "best_single_coverage": 1.0,
+          "best_single_tiou": 0.9923,
+          "best_neighbor_merge_coverage": 1.0
+        }
+      }
+    }
+  ]
+}
