@@ -2,7 +2,9 @@
 
 给 Agent 同一份剪辑要求之后，逐步检查候选素材、视觉与声音证据、时间定位、叙事编排、出片和审片。完整矩阵包含 15 次首轮工作流、12 次 Oracle、8 次独立配对验证，以及 8 次审片试验。
 
-[完整实验展板](full-matrix.html) · [逐项工作流与时间线](data/full-matrix.json) · [模块逐项结果](data/full-module-observations.json) · [实验方法](docs/PROTOCOL.md)
+在魔搭可以直接阅读完整展板、播放公开成片和查阅时间线。 [打开在线展板](https://www.modelscope.cn/studios/fpddmw/agentic-video-editing-bottleneck?mode=full)
+
+[展板 HTML 源文件](full-matrix.html) · [逐项工作流与时间线](data/full-matrix.json) · [模块逐项结果](data/full-module-observations.json) · [实验方法](docs/PROTOCOL.md)
 
 ## 公开成片
 
